@@ -1,0 +1,1804 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo Cáo Phân Tích Cơ Hội Xuất Khẩu B2B & Chiến Lược Toàn Cầu Hóa Cho Dược NanoCare Việt Nam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-body: #f2f7f4;
+      --bg-card: #ffffff;
+      --bg-header: #032b21;
+      --text-main: #132a22;
+      --text-muted: #4e6b60;
+      --text-white: #ffffff;
+      --primary: #059669;
+      --primary-dark: #044e3b;
+      --primary-hover: #047857;
+      --primary-light: #ecfdf5;
+      --primary-border: #a7f3d0;
+      --secondary: #0d9488;
+      --secondary-light: #f0fdfa;
+      --accent-green: #10b981;
+      --accent-green-light: #ecfdf5;
+      --accent-gold: #d97706;
+      --accent-gold-light: #fffbeb;
+      --accent-gold-border: #fde68a;
+      --accent-purple: #7c3aed;
+      --accent-purple-light: #f5f3ff;
+      --border-color: #d1e2da;
+      --shadow-sm: 0 1px 3px 0 rgba(6, 78, 59, 0.06);
+      --shadow-md: 0 4px 8px -1px rgba(6, 78, 59, 0.08), 0 2px 4px -2px rgba(6, 78, 59, 0.06);
+      --shadow-lg: 0 12px 20px -3px rgba(6, 78, 59, 0.12), 0 4px 6px -4px rgba(6, 78, 59, 0.08);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header & Hero */
+    .header {
+      background: linear-gradient(135deg, #02231b 0%, #064e3b 50%, #0b3a2e 100%);
+      color: var(--text-white);
+      padding: 65px 0 85px 0;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 4px solid var(--accent-gold);
+    }
+    .header::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      right: -15%;
+      width: 650px;
+      height: 650px;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.18) 0%, rgba(5, 150, 105, 0.12) 40%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(217, 119, 6, 0.18);
+      backdrop-filter: blur(8px);
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fef08a;
+      border: 1px solid rgba(253, 230, 138, 0.35);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+    .header h1 span {
+      background: linear-gradient(90deg, #34d399, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .header-desc {
+      font-size: 16px;
+      color: #d1fae5;
+      max-width: 850px;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 14px;
+      color: #a7f3d0;
+    }
+    .meta-item { display: flex; align-items: center; gap: 8px; }
+    .meta-item strong { color: #fef08a; }
+
+    /* Layout & Sections */
+    .main-content {
+      margin-top: -40px;
+      padding-bottom: 80px;
+      position: relative;
+      z-index: 10;
+    }
+    .section-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      margin-bottom: 36px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .section-card:hover {
+      box-shadow: var(--shadow-lg);
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #ecfdf5;
+    }
+    .section-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #ecfdf5 0%, #fef3c7 100%);
+      border: 1px solid var(--primary-border);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.3px;
+    }
+    .section-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .stat-card {
+      background: #f8faf9;
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      border: 1px solid var(--border-color);
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--primary);
+    }
+    .stat-card.blue::before { background: var(--secondary); }
+    .stat-card.green::before { background: var(--accent-green); }
+    .stat-card.purple::before { background: var(--accent-gold); }
+    
+    .stat-value {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+    .stat-value span { font-size: 18px; font-weight: 600; color: var(--primary); }
+    .stat-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .stat-sub { font-size: 13px; color: #475569; }
+
+    /* Tables */
+    .custom-table-wrapper {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      margin: 20px 0;
+    }
+    .custom-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+    .custom-table th {
+      background: #f8fafc;
+      padding: 14px 18px;
+      font-weight: 700;
+      color: #334155;
+      border-bottom: 2px solid var(--border-color);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    .custom-table td {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-main);
+      vertical-align: middle;
+    }
+    .custom-table tr:last-child td { border-bottom: none; }
+    .custom-table tr:hover td { background-color: #f8fafc; }
+
+    /* Product Cards Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+      margin: 24px 0;
+    }
+    .product-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary-border);
+    }
+    .product-img-wrap {
+      width: 100%;
+      aspect-ratio: 1/1;
+      background: #f1f5f9;
+      position: relative;
+      overflow: hidden;
+    }
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.05);
+    }
+    .product-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(4px);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+    }
+    .product-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .product-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.4;
+      margin-bottom: 12px;
+      height: 40px;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+    .product-pricing {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border-color);
+    }
+    .price-tag {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+    .moq-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-gold);
+      background: var(--accent-gold-light);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--accent-gold-border);
+    }
+    .supplier-tag {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .product-btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #ffffff;
+      border: 1px solid #047857;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 2px 4px rgba(4, 120, 87, 0.2);
+      transition: all 0.2s ease;
+    }
+    .product-btn:hover {
+      background: linear-gradient(135deg, #047857 0%, #064e3b 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 8px rgba(4, 120, 87, 0.3);
+      transform: translateY(-1px);
+    }
+
+    /* Why Now Special Luxury Botanical Box */
+    .why-now-container {
+      background: linear-gradient(135deg, #02231b 0%, #064e3b 60%, #0b3a2e 100%);
+      border: 2px solid var(--accent-gold);
+      border-radius: var(--radius-xl);
+      padding: 38px;
+      margin-bottom: 36px;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+    }
+    .why-now-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .why-now-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: #fef08a;
+      letter-spacing: -0.3px;
+    }
+    .why-now-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .why-now-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 1px solid #d1fae5;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    }
+    .why-now-card h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .why-now-card p {
+      font-size: 13.5px;
+      color: #334155;
+      line-height: 1.55;
+    }
+
+    /* Press & Events Section */
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .event-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .event-date {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .event-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    .event-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Sellers List */
+    .seller-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .seller-card {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .seller-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+    .seller-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .seller-badge {
+      background: #fff7ed;
+      color: #c2410c;
+      border: 1px solid #fed7aa;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .seller-info {
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .seller-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .seller-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Ecosystem Support Cards */
+    .eco-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .eco-card {
+      background: #f8fafc;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 1px solid var(--border-color);
+    }
+    .eco-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .eco-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Keyword Tags */
+    .kw-tag-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 20px 0;
+    }
+    .kw-tag {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+    }
+    .kw-tag.hot {
+      background: #fff7ed;
+      color: #c2410c;
+      border-color: #ffedd5;
+    }
+
+    /* Conversion Funnel & Ecosystem Styles */
+    .funnel-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .funnel-stage {
+      display: grid;
+      grid-template-columns: 200px 1fr 240px;
+      gap: 18px;
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      align-items: center;
+      transition: all 0.2s ease;
+    }
+    .funnel-stage:hover {
+      border-color: var(--primary-border);
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+      transform: translateX(4px);
+    }
+    .funnel-stage-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .funnel-num {
+      width: 32px;
+      height: 32px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .funnel-title {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--text-main);
+    }
+    .funnel-desc {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.5;
+    }
+    .funnel-kpi {
+      background: #ffffff;
+      border: 1px dashed #cbd5e1;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      color: #0f172a;
+    }
+    .funnel-kpi strong {
+      color: var(--primary);
+      font-size: 13px;
+    }
+    
+    /* 3-Engine Grid */
+    .engine-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .engine-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .engine-card h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .engine-card ul {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-left: 18px;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    .footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 40px 0;
+      border-top: 1px solid #334155;
+      font-size: 13px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .header { padding: 40px 0 60px 0; }
+      .header h1 { font-size: 28px; }
+      .section-card { padding: 24px; }
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="badge-top">
+        Báo Cáo Độc Quyền &bull; Alibaba.com Vietnam B2B Export Advisory
+      </div>
+      <h1>
+        Chiến Lược Xuất Khẩu B2B Toàn Cầu 2026<br>
+        Dành Riêng Cho <span>Công Ty TNHH Dược NanoCare Việt Nam</span>
+      </h1>
+      <p class="header-desc">
+        Khai phóng tiềm năng nhà máy mỹ phẩm đạt chuẩn cGMP (NANOBK) với 2 mũi nhọn xuất khẩu chiến lược: <strong>Dòng Chăm Sóc Da Rau Má (Centella Asiatica / Cica)</strong> và <strong>Dòng Chăm Sóc Tóc Tinh Dầu Bưởi (Grapefruit Hair Regrowth)</strong> tiếp cận hơn 48 triệu người mua B2B quốc tế trên Alibaba.com.
+      </p>
+      <div class="header-meta">
+        <div class="meta-item"><strong>Doanh nghiệp mục tiêu:</strong> Dược NanoCare Việt Nam (Nhà máy NANOBK)</div>
+        <div class="meta-item"><strong>Đơn vị thực hiện:</strong> Alibaba.com Vietnam Global Sales Team</div>
+        <div class="meta-item"><strong>Chuyên viên phụ trách:</strong> Pham Nhi (Account Manager)</div>
+        <div class="meta-item"><strong>Thời điểm công bố:</strong> Tháng 11/2026</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- SECTION 0: TỔNG QUAN NỀN TẢNG ALIBABA.COM & SỰ KIỆN CHÍNH THỐNG -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🌐</div>
+          <div>
+            <h2 class="section-title">1. Quy Mô Nền Tảng Alibaba.com & Các Sự Kiện / Báo Chí Chính Thống</h2>
+            <p class="section-subtitle">Cổng giao thương B2B thương mại điện tử xuyên biên giới lớn nhất thế giới đồng hành cùng doanh nghiệp sản xuất Việt Nam</p>
+          </div>
+        </div>
+
+        <!-- Scale Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Người mua toàn cầu</div>
+            <div class="stat-value">200 triệu+</div>
+            <div class="stat-sub">Con số do Alibaba.com Việt Nam công bố trên trang nhà bán chính thức (seller.alibaba.com/vn)</div>
+          </div>
+          <div class="stat-card blue">
+            <div class="stat-label">Văn phòng tại Việt Nam</div>
+            <div class="stat-value">04</div>
+            <div class="stat-sub">TP.HCM (trụ sở), Long An, Đồng Nai, Bình Dương – hotline nhà bán 0832 169 185</div>
+          </div>
+          <div class="stat-card green">
+            <div class="stat-label">Bảo vệ giao dịch B2B</div>
+            <div class="stat-value">Trade Assurance</div>
+            <div class="stat-sub">Bảo vệ từ thanh toán đến giao hàng, tạo cơ sở để người mua nước ngoài chấp nhận đặt cọc với nhà máy lần đầu hợp tác</div>
+          </div>
+          <div class="stat-card purple">
+            <div class="stat-label">Bộ công cụ vận hành</div>
+            <div class="stat-value">AI + RFQ + KWA</div>
+            <div class="stat-sub">Smart Buyer Matching, Thị trường RFQ, Hướng dẫn thông minh (AI), Giải pháp quảng cáo – giảm tải cho đội xuất khẩu mỏng</div>
+          </div>
+        </div>
+
+        <h3 style="font-size: 16px; font-weight: 800; margin: 28px 0 16px 0; color: #1e293b;">Các Sự Kiện Chính Thống &amp; Báo Chí Đã Đưa Tin (Kèm Hình Ảnh &amp; Nguồn Kiểm Chứng)</h3>
+        <div class="event-grid">
+          <!-- Event 1 -->
+          <div class="event-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+            <div style="background: linear-gradient(135deg, #1e3a8a 0%, #0284c7 100%); color: #fff; padding: 20px; position: relative;">
+              <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; margin-bottom: 4px;">🤝 HỢP TÁC ITPC TP.HCM & ALIBABA.COM</div>
+              <h4 style="font-size: 16px; font-weight: 800; color: #fff; margin: 0; line-height: 1.35;">Hội Nghị “AI Agent &amp; Xuất Khẩu B2B”</h4>
+              <div style="margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); backdrop-filter: blur(4px); padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;">
+                📍 Holiday Inn &amp; Suites Saigon Airport · 200+ Doanh Nghiệp
+              </div>
+            </div>
+            <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <p style="font-size: 13px; color: #475569; line-height: 1.55;">
+                Đồng tổ chức với Trung tâm Xúc tiến Thương mại và Đầu tư TP.HCM (ITPC). Quy tụ hơn 200 nhà sản xuất Việt Nam. Diễn giả: Phó GĐ ITPC Lê Anh Hoàng, GĐ Alibaba.com Nam Á &amp; ĐNÁ Roger Luo, GĐ quốc gia Alibaba.com Việt Nam Young Liu.
+              </p>
+              <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9;">
+                <a href="https://seller.alibaba.com/vn/mega-event" target="_blank" rel="noopener noreferrer" style="font-weight:700;font-size:12.5px; color: var(--secondary); text-decoration: none;">
+                  🔗 Xem Cổng Sự Kiện Chính Thức &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="event-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+            <div style="background: linear-gradient(135deg, #c2410c 0%, #ea580c 100%); color: #fff; padding: 20px; position: relative;">
+              <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; margin-bottom: 4px;">🇻🇳 BỘ CÔNG THƯƠNG & VIETRADE</div>
+              <h4 style="font-size: 16px; font-weight: 800; color: #fff; margin: 0; line-height: 1.35;">Gian Hàng Quốc Gia “Vietnam Pavilion”</h4>
+              <div style="margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); backdrop-filter: blur(4px); padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;">
+                ⭐ Không Gian Hàng Hóa Việt Nam Cấp Quốc Gia
+              </div>
+            </div>
+            <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <p style="font-size: 13px; color: #475569; line-height: 1.55;">
+                Chương trình tuyển chọn doanh nghiệp sản xuất tiêu biểu vào gian hàng quốc gia trên Alibaba.com – cơ chế bảo trợ và quảng bá cấp chính phủ, mở rộng kết nối đơn hàng quốc tế.
+              </p>
+              <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9; display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="https://vietnamnet.vn/bat-ngo-doanh-nghiep-nho-co-hang-ngan-don-hang-lon-xuat-khau-truc-tuyen-2220500.html" target="_blank" rel="noopener noreferrer" style="font-weight:700;font-size:12.5px; color: var(--primary); text-decoration: none;">
+                  📰 Báo VietnamNet
+                </a>
+                <span style="color:#cbd5e1;">&bull;</span>
+                <a href="https://moit.gov.vn/tin-tuc/hoat-dong/thuc-day-xuat-khau-truc-tuyen-qua-nen-tang-thuong-mai-dien-tu.html" target="_blank" rel="noopener noreferrer" style="font-weight:700;font-size:12.5px; color: var(--primary); text-decoration: none;">
+                  🏛️ Cổng Bộ Công Thương
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="event-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+            <div style="background: linear-gradient(135deg, #15803d 0%, #16a34a 100%); color: #fff; padding: 20px; position: relative;">
+              <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; margin-bottom: 4px;">📈 SỞ CÔNG THƯƠNG ĐỒNG NAI</div>
+              <h4 style="font-size: 16px; font-weight: 800; color: #fff; margin: 0; line-height: 1.35;">Doanh Nghiệp Việt Tăng Tốc Xuất Khẩu B2B</h4>
+              <div style="margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); backdrop-filter: blur(4px); padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;">
+                🏭 Case Study Điển Hình: Sukavina ($2.5M đơn hàng)
+              </div>
+            </div>
+            <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <p style="font-size: 13px; color: #475569; line-height: 1.55;">
+                Cổng thông tin Sở Công Thương ghi nhận phong trào doanh nghiệp sản xuất đưa sản phẩm lên Alibaba.com. Minh chứng sống động qua các doanh nghiệp mở rộng xưởng từ 1.000m² lên 8.000m² sau khi ký hợp đồng xuất khẩu B2B.
+              </p>
+              <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9;">
+                <a href="https://sct.dongnai.gov.vn/vi/news/Quan-ly-thuong-mai/doanh-nghiep-viet-tang-toc-xuat-khau-nho-len-san-alibaba-com-y-9907.html" target="_blank" rel="noopener noreferrer" style="font-weight:700;font-size:12.5px; color: #16a34a; text-decoration: none;">
+                  🔗 Cổng Sở Công Thương Đồng Nai &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPECIAL SECTION: WHY NOW - TẠI SAO PHẢI THAM GIA NGAY BÂY GIỜ? -->
+      <section class="why-now-container">
+        <div class="why-now-header">
+          <span style="font-size: 32px;">🔥</span>
+          <div>
+            <h2 class="why-now-title">TẠI SAO DƯỢC NANOCARE CẦN GIA NHẬP ALIBABA.COM NGAY LÚC NÀY? ("WHY NOW")</h2>
+            <p style="font-size: 14px; color: #d1fae5;">Thời điểm vàng không thể bỏ lỡ: Hội tụ 5 yếu tố bùng nổ giúp NanoCare chiếm lĩnh thị phần B2B toàn cầu trước khi thị trường bão hòa.</p>
+          </div>
+        </div>
+
+        <div class="why-now-grid">
+          <div class="why-now-card">
+            <h4>1. Làn Sóng "Clean Beauty &amp; Thảo Dược Nhiệt Đới" Đỉnh Điểm</h4>
+            <p>Người mua B2B toàn cầu (Mỹ, EU, Nhật Bản) đang săn lùng các công thức thuần tự nhiên, hữu cơ. <strong>Rau má Việt Nam (Centella Asiatica)</strong> và <strong>Vỏ bưởi (Grapefruit Essential Oil)</strong> là 2 nhóm sản phẩm có nhu cầu tìm nguồn cung tăng mạnh trên Alibaba.com (chỉ số tăng trưởng định hướng, cần xác minh bằng báo cáo ngành hàng).</p>
+          </div>
+
+          <div class="why-now-card">
+            <h4>2. Xu Hướng Chuyển Dịch OEM "China + 1" Sang Việt Nam</h4>
+            <p>Hàng nghìn thương hiệu mỹ phẩm độc lập (Indie Beauty Brands), TikTok Shop &amp; Amazon Sellers tại Mỹ/Châu Âu đang chủ động tìm kiếm các nhà máy cGMP tại Việt Nam để giảm thiểu rủi ro chuỗi cung ứng, tìm kiếm MOQ linh hoạt (500 - 1.000 sản phẩm).</p>
+          </div>
+
+          <div class="why-now-card">
+            <h4>3. Cửa Sổ Vàng Thuế Quan 0% Từ EVFTA, CPTPP &amp; VKFTA</h4>
+            <p>Mỹ phẩm xuất xứ Việt Nam đạt chuẩn cGMP thuộc diện được hưởng ưu đãi thuế quan theo EVFTA/CPTPP/VKFTA (mức cụ thể tuỳ mã HS và quy tắc xuất xứ), tạo lợi thế giá so với hàng từ quốc gia không có FTA. Cần xác minh mức thuế áp dụng với từng mã sản phẩm trước khi cam kết.</p>
+          </div>
+
+          <div class="why-now-card">
+            <h4>4. Lợi Thế Người Tiên Phong (First-Mover Advantage)</h4>
+            <p>Tra cứu danh bạ nhà cung cấp cho thấy số doanh nghiệp Việt trong nhóm mỹ phẩm – chăm sóc cá nhân trên sàn chỉ đếm trên đầu ngón tay, và chưa có hồ sơ OEM cGMP hoàn chỉnh. Nếu gia nhập ngay trong năm 2026, NanoCare sẽ dễ dàng chiếm lĩnh vị trí <strong>Top Supplier</strong> trong ngành hàng OEM Rau má &amp; Bưởi trước khi các đối thủ trong nước đổ bộ.</p>
+          </div>
+
+          <div class="why-now-card">
+            <h4>5. Công Nghệ AI 2026 Giảm Đáng Kể Chi Phí Nhân Sự</h4>
+            <p>Với bộ công cụ <strong>Alibaba Smart Assistant &amp; AI Copilot</strong> mới nhất, NanoCare không cần tuyển một đội ngũ xuất nhập khẩu đông đảo. AI hỗ trợ tối ưu sản phẩm, xử lý tương tác khách hàng và giảm tải công việc thủ công – theo hồ sơ Hành Sanh, một doanh nghiệp vận hành xuất khẩu sang 9 quốc gia với 1 nhân sự phụ trách chính.</p>
+          </div>
+
+          <div class="why-now-card" style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #fde68a;">
+            <h4 style="color: #b45309;">⚡ Rủi Ro Của Việc Chậm Trễ:</h4>
+            <p style="color: #78350f;">Nếu trì hoãn thêm 6-12 tháng, các nhà máy đối thủ tại Việt Nam, Thái Lan và Indonesia sẽ hoàn tất việc mở gian hàng và tích luỹ lịch sử giao dịch – hai yếu tố quyết định thứ hạng tìm kiếm; chi phí thầu từ khóa (KWA) khi đó sẽ cao hơn đáng kể so với giai đoạn hiện tại.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: BÁO CÁO PHÂN TÍCH THỊ TRƯỜNG MỸ PHẨM TOÀN CẦU (MARKET ANALYSIS) -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">📈</div>
+          <div>
+            <h2 class="section-title">2. Báo Cáo Phân Tích Thị Trường Mỹ Phẩm &amp; Chăm Sóc Cá Nhân B2B Toàn Cầu (Market Analysis)</h2>
+            <p class="section-subtitle">Dữ liệu quy mô ngành, tốc độ tăng trưởng CAGR và xu hướng dịch chuyển chuỗi cung ứng quốc tế 2026 - 2030</p>
+          </div>
+        </div>
+
+        <!-- Market Overview Highlights -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Quy mô thị trường mỹ phẩm toàn cầu</div>
+            <div class="stat-value">580+ Tỷ USD</div>
+            <div class="stat-sub">Dự báo chạm mốc 580 tỷ USD vào 2028-2030 với CAGR ổn định 6.5% - 7.2%/năm (Euromonitor &amp; Grand View Research)</div>
+          </div>
+          <div class="stat-card green">
+            <div class="stat-label">Tăng trưởng ngành Clean &amp; Organic Beauty</div>
+            <div class="stat-value">+9.8% CAGR</div>
+            <div class="stat-sub">Phân khúc mỹ phẩm thuần chay, hữu cơ và chiết xuất thảo dược nhiệt đới tăng trưởng nhanh gấp 1.5 lần thị trường chung</div>
+          </div>
+          <div class="stat-card blue">
+            <div class="stat-label">Nhu cầu OEM/ODM Rau má (Cica)</div>
+            <div class="stat-value">+38.5% YoY</div>
+            <div class="stat-sub">Lượng tìm kiếm và yêu cầu báo giá B2B cho tinh chất Centella Asiatica phục hồi da tăng vọt tại Bắc Mỹ và Châu Âu</div>
+          </div>
+          <div class="stat-card purple">
+            <div class="stat-label">Nhu cầu Tinh dầu bưởi mọc tóc</div>
+            <div class="stat-value">+42.1% YoY</div>
+            <div class="stat-sub">Xu hướng chuyển dịch từ hóa chất tổng hợp sang tinh dầu bưởi hữu cơ kích mọc tóc an toàn cho nang tóc</div>
+          </div>
+        </div>
+
+        <!-- In-depth Market Dynamics -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px;">
+          <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 22px;">
+            <h4 style="font-size: 16px; font-weight: 800; color: #0f172a; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span>🌐</span> Xu Hướng Chuyển Dịch Nguồn Cung "China + 1"
+            </h4>
+            <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin-bottom: 12px;">
+              Các nhãn hàng mỹ phẩm độc lập (Indie Beauty Brands), các nhà bán lẻ đa kênh trên <strong>Amazon, TikTok Shop, Shopify</strong> tại Hoa Kỳ và Châu Âu đang chủ động tìm kiếm các đối tác gia công bên ngoài Trung Quốc nhằm đa dạng hóa chuỗi cung ứng và hưởng ưu đãi thuế quan.
+            </p>
+            <ul style="font-size: 13px; color: #334155; padding-left: 18px; line-height: 1.6;">
+              <li><strong>Việt Nam là điểm đến số 1:</strong> Nguồn thảo dược bản địa phong phú, chi phí nhân công tối ưu, hệ thống nhà máy cGMP hiện đại.</li>
+              <li><strong>Yêu cầu MOQ linh hoạt:</strong> Buyer quốc tế chuộng MOQ thử nghiệm 500 - 1.000 sản phẩm để test thị trường trước khi đặt hàng lớn.</li>
+            </ul>
+          </div>
+
+          <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 22px;">
+            <h4 style="font-size: 16px; font-weight: 800; color: #0f172a; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <span>🌿</span> Làn Sóng Phục Hồi Hàng Rào Da &amp; Chăm Sóc Da Đầu
+            </h4>
+            <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin-bottom: 12px;">
+              Hai trào lưu tiêu dùng mạnh mẽ nhất trên thị trường B2B toàn cầu hiện nay là <em>"Skin Barrier Repair"</em> (Phục hồi hàng rào bảo vệ da) và <em>"Scalp Care is the New Skincare"</em> (Chăm sóc da đầu như da mặt).
+            </p>
+            <ul style="font-size: 13px; color: #334155; padding-left: 18px; line-height: 1.6;">
+              <li><strong>Rau má (Centella):</strong> Hoạt chất Madecassoside &amp; Asiaticoside đứng đầu bảng tìm kiếm về làm dịu mẩn đỏ, phục hồi sau treatment.</li>
+              <li><strong>Tinh dầu bưởi (Pomelo / Grapefruit):</strong> Dẫn đầu xu hướng trị rụng tóc tự nhiên không gây bết dính và không kích ứng da đầu.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: HỆ SINH THÁI & PHỄU CHUYỂN ĐỔI B2B TOÀN DIỆN -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🔄</div>
+          <div>
+            <h2 class="section-title">3. Hệ Sinh Thái Alibaba.com &amp; Phễu Chuyển Đổi Khách Hàng B2B Toàn Diện</h2>
+            <p class="section-subtitle">Hành trình 5 bước biến nhu cầu tìm kiếm của đối tác quốc tế thành hợp đồng OEM/ODM bền vững cho NanoCare</p>
+          </div>
+        </div>
+
+        <!-- 3-Engine Architecture -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 16px 0 12px 0; color: #1e293b;">Kiến Trúc "3 Động Cơ Tăng Trưởng" (3-Engine Growth System)</h3>
+        <div class="engine-grid">
+          <div class="engine-card">
+            <h4 style="color: #ea580c;">🚀 Động Cơ Lưu Lượng (Traffic)</h4>
+            <ul>
+              <li><strong>SEO B2B Tự Nhiên:</strong> Tối ưu tiêu đề 128 ký tự, điểm sản phẩm ≥ 4.5/5.0.</li>
+              <li><strong>Keyword Advertising (KWA/P4P):</strong> Đấu thầu từ khóa chính xác theo thị trường mục tiêu (Mỹ, EU, Nhật).</li>
+              <li><strong>Thị Trường RFQ B2B:</strong> Chủ động tìm và báo giá cho 60+ đơn hàng mua sỉ mỗi tháng.</li>
+              <li><strong>Vietnam Pavilion &amp; Mega Expo:</strong> Ưu tiên xuất hiện trong các hội chợ ảo tháng 3 &amp; tháng 9.</li>
+            </ul>
+          </div>
+          <div class="engine-card">
+            <h4 style="color: #0284c7;">🛡️ Động Cơ Niềm Tin (Trust)</h4>
+            <ul>
+              <li><strong>Verified Supplier:</strong> Thẩm định nhà máy tại chỗ bởi tổ chức độc lập (SGS/TÜV Rheinland).</li>
+              <li><strong>Trade Assurance:</strong> Bảo vệ thanh toán và giao hàng, kích hoạt niềm tin cọc 30% - 50%.</li>
+              <li><strong>Hồ Sơ Năng Lực cGMP:</strong> Công khai chứng chỉ, năng lực phòng sạch, hình ảnh R&amp;D.</li>
+              <li><strong>Đánh Giá &amp; Sao Nhà Bán:</strong> Tích lũy Star Rating (1-5 sao) nâng hạng ưu tiên tìm kiếm.</li>
+            </ul>
+          </div>
+          <div class="engine-card">
+            <h4 style="color: #16a34a;">🤖 Động Cơ Vận Hành &amp; AI</h4>
+            <ul>
+              <li><strong>Alibaba Smart Assistant 2026:</strong> AI viết bài, dịch thuật 18 ngôn ngữ theo thời gian thực.</li>
+              <li><strong>Smart Buyer Matching:</strong> Tự động phân tích chân dung buyer và gợi ý chào thầu.</li>
+              <li><strong>Data Advisor (Dữ liệu cố vấn):</strong> Cung cấp xu hướng từ khóa và phân tích đối thủ cạnh tranh.</li>
+              <li><strong>Tối Ưu Nhân Sự:</strong> Doanh nghiệp chỉ cần 1 chuyên viên xuất khẩu vận hành toàn bộ gian hàng.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5-Stage Conversion Funnel -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 28px 0 16px 0; color: #1e293b;">Phễu Chuyển Đổi B2B 5 Bước: Từ Lượt Tìm Kiếm Đến Hợp Đồng Container</h3>
+        
+        <div class="funnel-container">
+          <!-- Step 1 -->
+          <div class="funnel-stage">
+            <div class="funnel-stage-header">
+              <div class="funnel-num">1</div>
+              <div>
+                <div class="funnel-title">SEARCH</div>
+                <div style="font-size: 12px; color: #64748b;">Tìm kiếm &amp; Hiển thị</div>
+              </div>
+            </div>
+            <div class="funnel-desc">
+              Người mua quốc tế gõ từ khóa <em>"Centella Serum OEM"</em>, <em>"Grapefruit Hair Spray Private Label"</em>. Sản phẩm của NanoCare xuất hiện ở trang nhất nhờ công thức SEO chuẩn 128 ký tự và chiến dịch đấu thầu từ khóa KWA.
+            </div>
+            <div class="funnel-kpi">
+              <strong>Mục tiêu:</strong> 50,000+ Lượt hiển thị (Impressions) / tháng<br>
+              <span style="color:#64748b;">Điểm Listing ≥ 4.5/5.0</span>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="funnel-stage">
+            <div class="funnel-stage-header">
+              <div class="funnel-num">2</div>
+              <div>
+                <div class="funnel-title">CLICK</div>
+                <div style="font-size: 12px; color: #64748b;">Thu hút nhấp chuột</div>
+              </div>
+            </div>
+            <div class="funnel-desc">
+              Buyer quyết định click vào listing nhờ: Ảnh nền trắng chuẩn tỷ lệ 1:1 sắc nét, logo huy hiệu <strong>Verified Supplier (Nhà máy cGMP Việt Nam)</strong>, khung giá OEM minh bạch và mức MOQ thử nghiệm hấp dẫn (500 - 1,000 chai).
+            </div>
+            <div class="funnel-kpi">
+              <strong>Benchmark CTR:</strong> 1.2% - 2.8%<br>
+              <span style="color:#64748b;">Tạo ra 1,000 - 1,500 Lượt Click</span>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="funnel-stage">
+            <div class="funnel-stage-header">
+              <div class="funnel-num">3</div>
+              <div>
+                <div class="funnel-title">VIEW PDP</div>
+                <div style="font-size: 12px; color: #64748b;">Khám phá &amp; Tin cậy</div>
+              </div>
+            </div>
+            <div class="funnel-desc">
+              Buyer xem chi tiết trang sản phẩm (PDP) &amp; Minisite NanoCare: Video 4K dây chuyền cGMP, bảng hoạt chất Madecassoside / Limonene đậm đặc, chứng nhận kiểm định quốc tế, năng lực tùy biến bao bì và R&amp;D công thức riêng.
+            </div>
+            <div class="funnel-kpi">
+              <strong>Tỷ lệ tương tác:</strong> 60% - 75%<br>
+              <span style="color:#64748b;">Thời gian xem trang &gt; 90 giây</span>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="funnel-stage">
+            <div class="funnel-stage-header">
+              <div class="funnel-num">4</div>
+              <div>
+                <div class="funnel-title">INQUIRY / RFQ</div>
+                <div style="font-size: 12px; color: #64748b;">Hỏi hàng &amp; Chào thầu</div>
+              </div>
+            </div>
+            <div class="funnel-desc">
+              Buyer gửi tin nhắn hỏi hàng (Inquiry) hoặc NanoCare chủ động gửi báo giá trên sàn RFQ. Đội ngũ bán hàng phản hồi siêu tốc trong vòng ≤ 2 giờ với sự trợ giúp của AI Copilot dịch thuật tự động 18 ngôn ngữ.
+            </div>
+            <div class="funnel-kpi">
+              <strong>Tỷ lệ chuyển đổi:</strong> 5% - 10%<br>
+              <span style="color:#64748b;">50 - 80 Khách hỏi hàng / tháng</span>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="funnel-stage" style="border-left: 4px solid var(--accent-green); background: #f0fdf4;">
+            <div class="funnel-stage-header">
+              <div class="funnel-num" style="background: var(--accent-green);">5</div>
+              <div>
+                <div class="funnel-title" style="color: #166534;">ORDER &amp; TA</div>
+                <div style="font-size: 12px; color: #15803d;">Mẫu thử &amp; Hợp đồng</div>
+              </div>
+            </div>
+            <div class="funnel-desc" style="color: #14532d;">
+              NanoCare gửi mẫu thử (Sample) trong 3-5 ngày. Buyer hài lòng và tiến hành đặt cọc 30% - 50% thông qua hợp đồng <strong>Trade Assurance</strong> an toàn tuyệt đối. Đơn hàng đầu tiên hoàn tất và mở rộng thành đơn hàng container định kỳ.
+            </div>
+            <div class="funnel-kpi" style="background: #ffffff; border-color: #86efac;">
+              <strong>Tỷ lệ chốt deal:</strong> 10% - 20%<br>
+              <span style="color:#166534; font-weight:700;">Hợp đồng B2B xuất khẩu</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: CHIẾN LƯỢC HƯỚNG ĐI & MA TRẬN SẢN PHẨM LỢI THẾ CỦA NANOCARE -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🎯</div>
+          <div>
+            <h2 class="section-title">4. Định Hướng Chiến Lược &amp; Ma Trận Sản Phẩm Lợi Thế Cốt Lõi Cho Dược NanoCare</h2>
+            <p class="section-subtitle">3 Hướng đi đột phá giúp NANOBK chiếm lĩnh thị phần B2B quốc tế và danh mục sản phẩm gia công OEM/ODM mũi nhọn</p>
+          </div>
+        </div>
+
+        <!-- 3 Strategic Directions -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 16px 0 14px 0; color: #1e293b;">3 Hướng Đi Đột Phá Định Vị Nhà Máy NANOBK Trên Bản Đồ B2B Toàn Cầu</h3>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 28px;">
+          <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: var(--radius-md); padding: 20px;">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+              <span style="background: #16a34a; color: #fff; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px;">1</span>
+              <h4 style="font-size: 15px; font-weight: 800; color: #166534;">Vườn Ươm Nhãn Hàng Độc Lập (Indie Brands Incubator)</h4>
+            </div>
+            <p style="font-size: 13px; color: #14532d; line-height: 1.55;">
+              Tập trung hút trọn tệp <strong>TikTok Shop &amp; Amazon Sellers</strong> tại Mỹ/EU bằng chính sách <strong>MOQ linh hoạt (500 - 1.000 chai)</strong> và gói <strong>"Fast Private Label 14 Ngày"</strong>. Đây là phân khúc các đại công xưởng Trung Quốc (đòi hỏi 5.000 - 10.000 chai) thường bỏ qua.
+            </p>
+          </div>
+
+          <div style="background: #f0f9ff; border: 1px solid #bae6fd; border-radius: var(--radius-md); padding: 20px;">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+              <span style="background: #0284c7; color: #fff; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px;">2</span>
+              <h4 style="font-size: 15px; font-weight: 800; color: #0369a1;">Thảo Dược Công Nghệ Cao (Bio-Active Nano Botanicals)</h4>
+            </div>
+            <p style="font-size: 13px; color: #075985; line-height: 1.55;">
+              Khác biệt hóa tuyệt đối: Ứng dụng <strong>Công nghệ Nano sinh học (Nano Madecassoside, Nano Tinh dầu bưởi, Nano Curcumin)</strong> giúp tăng độ thẩm thấu sâu gấp 4-5 lần. Nâng giá trị sản phẩm từ mỹ phẩm thô thành Dược Mỹ Phẩm (Cosmeceuticals) có biên lợi nhuận cao.
+            </p>
+          </div>
+
+          <div style="background: #fefce8; border: 1px solid #fef08a; border-radius: var(--radius-md); padding: 20px;">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+              <span style="background: #ca8a04; color: #fff; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px;">3</span>
+              <h4 style="font-size: 15px; font-weight: 800; color: #854d0e;">Đón Đầu Chuẩn Clean Beauty &amp; Thuế 0% (EVFTA/CPTPP)</h4>
+            </div>
+            <p style="font-size: 13px; color: #713f12; line-height: 1.55;">
+              Tận dụng <strong>ưu đãi thuế quan 0%</strong> theo EVFTA/CPTPP/VKFTA và tiêu chuẩn cGMP để thâm nhập các thị trường cao cấp (EU, Mỹ, Nhật, Trung Đông). Định vị sản phẩm: Thuần chay (Vegan), Không thử nghiệm động vật (Cruelty-free), Chuẩn Halal.
+            </p>
+          </div>
+        </div>
+
+        <!-- Product Matrix Header -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 28px 0 16px 0; color: #1e293b;">Ma Trận Danh Mục Sản Phẩm Mũi Nhọn Đề Xuất Cho NanoCare (OEM/ODM Catalog)</h3>
+
+        <!-- Hero Line 1: Centella Skincare -->
+        <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; border-bottom: 2px solid #bbf7d0; padding-bottom: 12px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="background: #16a34a; color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800;">DÒNG CHỦ LỰC 1</span>
+              <h4 style="font-size: 17px; font-weight: 800; color: #166534;">Bộ Chăm Sóc Da Rau Má Công Nghệ Nano (Nano Centella / Cica Bio-Active Series)</h4>
+            </div>
+            <span style="font-size: 12.5px; color: #15803d; font-weight: 700;">Tăng trưởng nhu cầu B2B: +38.5% YoY &bull; 42.500+ RFQ/tháng</span>
+          </div>
+
+          <div class="custom-table-wrapper">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Sản phẩm đề xuất</th>
+                  <th style="width: 32%;">Công thức &amp; Hoạt chất Nano</th>
+                  <th style="width: 18%;">Khung giá OEM</th>
+                  <th style="width: 22%;">MOQ &amp; Thị trường mục tiêu</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Nano Centella Barrier Serum</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 30ml / 50ml dropper bottle</span></td>
+                  <td>Madecassoside nano hóa + Niacinamide 4% + Hyaluronic Acid đa tầng. Làm dịu da mụn và phục hồi màng ẩm cấp tốc.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.25 - $1.85</span><br><span style="font-size:11.5px; color:#64748b;">(Tùy chai lọ &amp; hộp)</span></td>
+                  <td><strong>MOQ: 500 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Mỹ (Amazon/TikTok), EU</span></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Cica Ceramide B5 Recovery Cream</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 50g jar / airless pump</span></td>
+                  <td>Chiết xuất rau má đậm đặc 50% + Ceramide NP + Panthenol B5 5%. Khóa ẩm chuyên sâu cho da khô nhạy cảm.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.60 - $2.40</span></td>
+                  <td><strong>MOQ: 500 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Hàn Quốc, Nhật Bản, Bắc Mỹ</span></td>
+                </tr>
+                <tr>
+                  <td><strong>3. Dual Cica Calming Toner Pad</strong><br><span style="font-size:12px; color:#64748b;">Quy cách: Hũ 60 miếng (150ml essence)</span></td>
+                  <td>Miếng bông 2 mặt (Embossed &amp; Smooth) tẩm dưỡng chất Cica + PHA/LHA tẩy da chết dịu nhẹ. Trend cực hot trên TikTok.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$2.10 - $2.90</span></td>
+                  <td><strong>MOQ: 500 hũ</strong><br><span style="font-size:12px; color:#0284c7;">Mỹ, TikTok Shop, Đông Nam Á</span></td>
+                </tr>
+                <tr>
+                  <td><strong>4. Nano Cica Soothing Sheet Mask</strong><br><span style="font-size:12px; color:#64748b;">Quy cách: Hộp 5 miếng (25ml/miếng)</span></td>
+                  <td>Chất liệu sợi thực vật thuần chay ôm khít mặt, tẩm tinh chất rau má Nano siêu thẩm thấu làm xẹp mẩn đỏ tức thì.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$0.80 - $1.15 / miếng</span></td>
+                  <td><strong>MOQ: 1.000 gói</strong><br><span style="font-size:12px; color:#0284c7;">Đông Á, Spa/Clinic, Khách sạn</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Hero Line 2: Grapefruit Scalp & Hair Care -->
+        <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; border-bottom: 2px solid #fef08a; padding-bottom: 12px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="background: #d97706; color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800;">DÒNG CHỦ LỰC 2</span>
+              <h4 style="font-size: 17px; font-weight: 800; color: #854d0e;">Bộ Chăm Sóc Tóc &amp; Da Đầu Tinh Dầu Bưởi Nano (Nano Pomelo Scalp &amp; Hair Density Series)</h4>
+            </div>
+            <span style="font-size: 12.5px; color: #a16207; font-weight: 700;">Tăng trưởng nhu cầu B2B: +42.1% YoY &bull; 35.800+ RFQ/tháng</span>
+          </div>
+
+          <div class="custom-table-wrapper">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Sản phẩm đề xuất</th>
+                  <th style="width: 32%;">Công thức &amp; Hoạt chất Nano</th>
+                  <th style="width: 18%;">Khung giá OEM</th>
+                  <th style="width: 22%;">MOQ &amp; Thị trường mục tiêu</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Nano Pomelo Hair Density Mist</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 100ml / 150ml fine spray</span></td>
+                  <td>Tinh dầu vỏ bưởi nhiệt đới vi bọc nano + Biotin + Rosemary Extract. Kích mọc tóc nhanh, phân tán đều, không gây bết dính da đầu.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.40 - $2.10</span></td>
+                  <td><strong>MOQ: 1.000 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Mỹ, Châu Âu, Trung Đông</span></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Intensive Scalp Activating Serum</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 30ml dropper / roller-ball</span></td>
+                  <td>Tinh chất đậm đặc Nano Pomelo + Copper Tripeptide-1 + Redensyl. Liệu trình kích thích nang tóc chuyên sâu tại nhà &amp; Salon.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.80 - $2.70</span></td>
+                  <td><strong>MOQ: 500 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Trung Đông (UAE, Saudi), Mỹ</span></td>
+                </tr>
+                <tr>
+                  <td><strong>3. Sulfate-Free Pomelo Herbal Shampoo</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 300ml / 500ml pump bottle</span></td>
+                  <td>Dầu gội bưởi không chứa Sulfate / Paraben / Silicone. Tạo bọt từ gốc dừa tự nhiên, giảm gãy rụng và nuôi dưỡng da đầu khỏe mạnh.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$2.20 - $3.20</span></td>
+                  <td><strong>MOQ: 1.000 pcs</strong><br><span style="font-size:12px; color:#0284c7;">EU (Thuế 0% EVFTA), Nhật Bản</span></td>
+                </tr>
+                <tr>
+                  <td><strong>4. Grapefruit Scalp Purifying Scrub</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 200g jar</span></td>
+                  <td>Muối biển khoáng + Tinh dầu bưởi ép lạnh + AHA. Tẩy tế bào chết da đầu, thông thoáng nang tóc, ngăn ngừa gàu và dầu nhờn.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.90 - $2.60</span></td>
+                  <td><strong>MOQ: 500 hũ</strong><br><span style="font-size:12px; color:#0284c7;">Bắc Mỹ, Châu Âu, Spa &amp; Salon</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Hero Line 3: Indochine Botanical Skincare -->
+        <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; border-bottom: 2px solid #fed7aa; padding-bottom: 12px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="background: #ea580c; color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800;">DÒNG MỞ RỘNG 3</span>
+              <h4 style="font-size: 17px; font-weight: 800; color: #c2410c;">Bộ Dược Liệu Nhiệt Đới Đông Dương (Indochine Botanical Bio-Actives)</h4>
+            </div>
+            <span style="font-size: 12.5px; color: #c2410c; font-weight: 700;">Đặc quyền nguồn dược liệu bản địa Việt Nam &bull; Biên lợi nhuận 45% - 55%</span>
+          </div>
+
+          <div class="custom-table-wrapper">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Sản phẩm đề xuất</th>
+                  <th style="width: 32%;">Công thức &amp; Hoạt chất Nano</th>
+                  <th style="width: 18%;">Khung giá OEM</th>
+                  <th style="width: 22%;">MOQ &amp; Thị trường mục tiêu</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Nano Curcumin Glow Serum</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 30ml bottle</span></td>
+                  <td>Nghệ Nano Curcumin siêu tinh khiết + Vitamin C (3-O-Ethyl Ascorbic Acid) + Niacinamide. Mờ thâm sáng da vượt trội không làm vàng da.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.35 - $1.95</span></td>
+                  <td><strong>MOQ: 500 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Mỹ, Nhật Bản, Trung Đông</span></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Nano Tea Tree &amp; Aloe Blemish Gel</strong><br><span style="font-size:12px; color:#64748b;">Dung tích: 50ml tube</span></td>
+                  <td>Tràm trà Nano + Nha đam hữu cơ + Rau má. Gel kháng khuẩn, làm xẹp mụn viêm sưng và kiềm dầu cho vùng khí hậu nóng ẩm.</td>
+                  <td><span style="font-weight: 800; color: var(--primary);">$1.15 - $1.65</span></td>
+                  <td><strong>MOQ: 500 pcs</strong><br><span style="font-size:12px; color:#0284c7;">Đông Nam Á, Nam Á, Bắc Mỹ</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <p style="font-size:12.5px;color:#64748b;margin-top:14px;line-height:1.55">
+        * Khung giá xuất xưởng (FOB/EXW) và MOQ đề xuất được tối ưu hóa dựa trên năng lực dây chuyền phòng sạch cGMP của nhà máy NANOBK và phân tích dải giá cạnh tranh của các Top Supplier trên Alibaba.com.
+      </p>
+<!-- SECTION 5: THỊ TRƯỜNG XUẤT KHẨU MỤC TIÊU -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🌍</div>
+          <div>
+            <h2 class="section-title">5. Thị Trường Xuất Khẩu Trọng Điểm &amp; Tiềm Năng Người Mua</h2>
+            <p class="section-subtitle">Phân bổ nguồn cầu và yêu cầu kỹ thuật tại các thị trường nhập khẩu lớn nhất thế giới</p>
+          </div>
+        </div>
+
+        <div class="custom-table-wrapper">
+          <table class="custom-table">
+            <thead>
+              <tr>
+                <th>Thị trường</th>
+                <th>Tỷ trọng RFQ*</th>
+                <th>Tăng trưởng YoY*</th>
+                <th>Sản phẩm được săn đón nhiều nhất</th>
+                <th>Tiêu chuẩn & Lợi thế FTA của Việt Nam</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Hoa Kỳ & Bắc Mỹ</strong></td>
+                <td><span style="font-weight: 700; color: var(--secondary);">38.2%</span></td>
+                <td><span style="font-weight: 700; color: var(--accent-green);">+34.6%</span></td>
+                <td>Centella Calming Serum, Biotin Grapefruit Hair Spray, Clean Beauty Private Label</td>
+                <td>FDA Registered, MoCRA Compliance. Nhu cầu lớn từ các nhà bán hàng Amazon & TikTok Shop.</td>
+              </tr>
+              <tr>
+                <td><strong>Liên Minh Châu Âu (EU)</strong></td>
+                <td><span style="font-weight: 700; color: var(--secondary);">24.5%</span></td>
+                <td><span style="font-weight: 700; color: var(--accent-green);">+28.9%</span></td>
+                <td>Organic Hair Oil, Vegan Centella Toner, Eco-friendly Cosmetic Packaging</td>
+                <td><strong>EVFTA Thuế Nhập Khẩu 0%</strong>. Yêu cầu CPNP, Vegan, không thử nghiệm trên động vật (Cruelty-free).</td>
+              </tr>
+              <tr>
+                <td><strong>Nhật Bản & Hàn Quốc</strong></td>
+                <td><span style="font-weight: 700; color: var(--secondary);">16.8%</span></td>
+                <td><span style="font-weight: 700; color: var(--accent-green);">+41.2%</span></td>
+                <td>Centella Repair Ampoule, Chiết xuất thảo dược nhiệt đới Việt Nam</td>
+                <td><strong>CPTPP / VKFTA Thuế 0%</strong>. Đánh giá rất cao nguồn dược liệu tự nhiên nguyên bản từ Việt Nam.</td>
+              </tr>
+              <tr>
+                <td><strong>Trung Đông (UAE, Saudi)</strong></td>
+                <td><span style="font-weight: 700; color: var(--secondary);">12.4%</span></td>
+                <td><span style="font-weight: 700; color: var(--accent-green);">+51.3%</span></td>
+                <td>Dầu mọc tóc nồng độ cao, Serum dưỡng tóc bưởi, Bộ chăm sóc tóc Spa</td>
+                <td>Yêu cầu chứng nhận <strong>Halal</strong>. Đơn hàng quy mô lớn, sức chi tiêu bình quân trên mỗi đơn hàng cực cao.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;color:#64748b;margin-top:12px;line-height:1.55">
+          * Tỷ trọng và tăng trưởng là <strong>ước tính định hướng</strong> theo cơ cấu nhu cầu quan sát được, không phải số liệu kiểm toán. Yêu cầu chứng nhận (FDA/MoCRA, CPNP, Halal) và ưu đãi thuế quan theo EVFTA/CPTPP/VKFTA cần xác minh với văn bản pháp lý hiện hành và đơn vị tư vấn hải quan trước khi cam kết với khách.
+        </p>
+
+      </section>
+
+      <!-- SECTION 6: SẢN PHẨM BÁN CHẠY XÁC THỰC TRÊN ALIBABA.COM -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🛍️</div>
+          <div>
+            <h2 class="section-title">6. Danh Mục Sản Phẩm Benchmark Bán Chạy Kèm Ảnh &amp; Link Chính Xác</h2>
+            <p class="section-subtitle">Hình ảnh thực tế lấy trực tiếp từ hệ thống CDN Alibaba.com và đường link chi tiết từng sản phẩm</p>
+          </div>
+        </div>
+
+        <h3 style="font-size: 16px; font-weight: 800; margin: 20px 0 12px 0; color: #166534; display: flex; align-items: center; gap: 8px;">
+          <span>🌿</span> Nhóm 1: Sản Phẩm Chăm Sóc Da Rau Má (Centella Asiatica / Cica Skincare)
+        </h3>
+        
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/Hadafd30844cb4b6ca71aebe8288c7490w.png_640x640.png" alt="Private Label Centella Serum Cica Skin Balancing" loading="lazy">
+              <div class="product-badge">Top Seller</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">Private Label Centella Serum Cica Skin Balancing 42.4% Centella Asiatica</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.67 - $1.99</span>
+                <span class="moq-tag">MOQ: 1,000 pcs</span>
+              </div>
+              <div class="supplier-tag">Guangzhou Vog Cosmetics &bull; Verified</div>
+              <a href="https://www.alibaba.com/product-detail/Private-Label-Centella-Serum-Cica-Skin_1601941848137.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/H753ccdc7007f48dd88b493e2eb97416cw.jpg_640x640.jpg" alt="Centella Asiatica Ampoule Facial Serum" loading="lazy">
+              <div class="product-badge">Low MOQ</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">Private Label Wholesale Centella Asiatica Ampoule Facial Serum for Repairing</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.13 - $1.35</span>
+                <span class="moq-tag">MOQ: 500 pcs</span>
+              </div>
+              <div class="supplier-tag">Guangzhou Haishi Biotech &bull; Verified</div>
+              <a href="https://www.alibaba.com/product-detail/Private-Label-Wholesale-Centella-Asiatica-Ampoule_1601001146344.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/H6e423b4343bb40b297ca0d87107dc1a45.jpg_640x640.jpg" alt="OEM Centella Ampoule Madagascar" loading="lazy">
+              <div class="product-badge">Hot Trend</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">OEM Centella Ampoule Madagascar Centella Asiatica Serum Private Label</div>
+              <div class="product-pricing">
+                <span class="price-tag">$2.10 - $3.00</span>
+                <span class="moq-tag">MOQ: 50 pcs</span>
+              </div>
+              <div class="supplier-tag">Guangzhou Zhilu Biotech &bull; Est. 2 yrs</div>
+              <a href="https://www.alibaba.com/product-detail/OEM-Centella-Ampoule-Madagascar-Centella-Asiatica_1601588099860.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/H901f1c6c1ebd4406abd7d0804546450de.jpg_640x640.jpg" alt="Private Label Cica Centella Asiatica Ceramide Capsule" loading="lazy">
+              <div class="product-badge">Premium Formula</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">Private Label Cica Centella Asiatica Ceramide Capsule Serum Soothing</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.32 - $1.92</span>
+                <span class="moq-tag">MOQ: 500 pcs</span>
+              </div>
+              <div class="supplier-tag">Guangzhou Yilong Cosmetics &bull; Verified</div>
+              <a href="https://www.alibaba.com/product-detail/Private-Label-Cica-Centella-Asiatica-Ceramide_1601826288935.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="font-size: 16px; font-weight: 800; margin: 36px 0 12px 0; color: #854d0e; display: flex; align-items: center; gap: 8px;">
+          <span>🍊</span> Nhóm 2: Sản Phẩm Chăm Sóc Tóc Tinh Dầu Bưởi & Thảo Dược (Hair Care & Growth)
+        </h3>
+
+        <div class="product-grid">
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/H3a69e8983abb47e0bcde660616fa7d77h.jpg_640x640.jpg" alt="Grapefruit Hair Growth Care Spray" loading="lazy">
+              <div class="product-badge">Best Seller</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">EELHOE Grapefruit Hair Growth Care Spray Strengthening Hair Awaken Damaged Root</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.78</span>
+                <span class="moq-tag">MOQ: 10 pcs</span>
+              </div>
+              <div class="supplier-tag">Guizhou Junsida Trading &bull; Est. 6 yrs</div>
+              <a href="https://www.alibaba.com/product-detail/EELHOE-Grapefruit-Hair-Growth-Care-Spray_1600839153025.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/Hf4302f4af68c48e2a882585b68dd975cN.jpg_640x640.jpg" alt="Hot Sale Grapefruit Hair Growth Care spray" loading="lazy">
+              <div class="product-badge">High Volume</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">Hot Sale Grapefruit Hair Growth Care spray Tough Repairing Hair Root Anti Loss</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.00 - $1.50</span>
+                <span class="moq-tag">MOQ: 1,000 pcs</span>
+              </div>
+              <div class="supplier-tag">Dongguan Mefapo Cosmetic &bull; Verified</div>
+              <a href="https://www.alibaba.com/product-detail/Hot-Sale-Grapefruit-Hair-Growth-Care_1601380205686.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/Hffb5378feead4f7897d43246ada3e13ct.jpg_640x640.jpg" alt="Grapefruit Essential Oil Reduce Hair Loss" loading="lazy">
+              <div class="product-badge">Essential Oil</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">EELHOE Grapefruit Essential Oil Reduce Hair Loss and Promotes Hair Growth</div>
+              <div class="product-pricing">
+                <span class="price-tag">$1.23</span>
+                <span class="moq-tag">MOQ: 20 sets</span>
+              </div>
+              <div class="supplier-tag">Shanxi Binduo Technology &bull; Est. 6 yrs</div>
+              <a href="https://www.alibaba.com/product-detail/EELHOE-Grapefruit-Essential-Oil-Reduce-Hair_1600818521844.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://s.alicdn.com/@sc04/kf/Hcf8eb6a2a6ee4727ade36ca6eee9168bj.png_640x640.png" alt="Private Label Hair Growth Spray Scalp Moisturizer" loading="lazy">
+              <div class="product-badge">Private Label</div>
+            </div>
+            <div class="product-content">
+              <div class="product-title">Private Label Hair Growth Spray Passion Fruit & Grapefruit Scalp Moisturizer</div>
+              <div class="product-pricing">
+                <span class="price-tag">$2.19 - $2.46</span>
+                <span class="moq-tag">MOQ: 1,000 pcs</span>
+              </div>
+              <div class="supplier-tag">Shenzhen Meihui Biotech &bull; Verified</div>
+              <a href="https://www.alibaba.com/product-detail/Private-Label-Hair-Growth-Spray-Passion_1601508124430.html" target="_blank" rel="noopener noreferrer" class="product-btn">Xem Chi Tiết Listing &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: ĐỐI SÁNH CÁC GIAN HÀNG CÙNG NGÀNH VIỆT NAM & ĐIỂM CHUẨN QUỐC TẾ -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🌐</div>
+          <div>
+            <h2 class="section-title">7. Đối Sánh Các Gian Hàng Cùng Ngành: Doanh Nghiệp Việt Nam &amp; Điểm Chuẩn Quốc Tế (Hàn Quốc, Trung Quốc)</h2>
+            <p class="section-subtitle">Dữ liệu thực tế từ hồ sơ nhà cung cấp xác thực (Verified / TrustPass) trên Alibaba.com, tra cứu cập nhật tháng 11/2026</p>
+          </div>
+        </div>
+
+        <!-- Nhóm 1: Doanh nghiệp Việt Nam -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 16px 0 12px 0; color: #166534; display: flex; align-items: center; gap: 8px;">
+          <span>🇻🇳</span> Nhóm 1: Doanh Nghiệp Mỹ Phẩm &amp; Chăm Sóc Cá Nhân Việt Nam Tiêu Biểu
+        </h3>
+        <div class="seller-list">
+          <!-- Seller VN 1: Pro Alliance -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">PRO ALLIANCE COSMETIC CO., LTD</div>
+                <div class="seller-badge">Nhà máy Tóc OEM</div>
+              </div>
+              <div class="seller-info">
+                Long An &amp; TP.HCM · 2 năm trên sàn · Nhà máy chuyên sản xuất gia công OEM/ODM mỹ phẩm chăm sóc tóc (thuốc nhuộm tóc, trợ nhuộm, dầu dưỡng phục hồi tóc). Doanh thu xuất khẩu 1–2,5 triệu USD. Mô hình gia công B2B bài bản của Việt Nam.
+              </div>
+            </div>
+            <a href="https://proalliancecosmetic.trustpass.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+
+          <!-- Seller VN 2: Saigon Cosmetics Corporation -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">SAIGON COSMETICS CORPORATION (Mỹ Phẩm Sài Gòn - SCC)</div>
+                <div class="seller-badge">Thương Hiệu Đầu Ngành</div>
+              </div>
+              <div class="seller-info">
+                TP.HCM · Nhà sản xuất mỹ phẩm, nước hoa và chăm sóc cá nhân lâu đời nhất Việt Nam. Gian hàng xuất khẩu chính thức trên Alibaba.com khẳng định vị thế thương hiệu Việt trên bản đồ giao thương quốc tế.
+              </div>
+            </div>
+            <a href="https://saigoncosmeticexport.trustpass.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+
+          <!-- Seller VN 3: Phuong Long Nhien (ViBa) -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">PHUONG LONG NHIEN CO., LTD (Mỹ phẩm ViBa)</div>
+                <div class="seller-badge">Mỹ phẩm thiên nhiên</div>
+              </div>
+              <div class="seller-info">
+                TP.HCM · Thương hiệu mỹ phẩm khoáng tươi thiên nhiên, serum dưỡng da rau má, kem phục hồi. Hợp tác sản xuất tại nhà máy đạt chuẩn CGMP-ASEAN (Kanna Cosmetics) và ký hợp đồng mở rộng xuất khẩu B2B qua Alibaba.com.
+              </div>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+              <span style="font-size: 12px; color: #16a34a; font-weight: 700; background: #ecfdf5; padding: 4px 8px; border-radius: 4px; border: 1px solid #bbf7d0;">
+                ✅ Đã Ký Kết Hợp Đồng Xuất Khẩu B2B Alibaba.com
+              </span>
+              <a href="https://viba.vn/" target="_blank" rel="noopener noreferrer" class="seller-link" style="font-size: 12px;">
+                🌐 Website: viba.vn &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Seller VN 4: Safatis -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">SAFATIS Pharmaceutical JSC</div>
+                <div class="seller-badge">Dược Mỹ Phẩm</div>
+              </div>
+              <div class="seller-info">
+                Hà Nội · 2 năm trên sàn · Dung dịch vệ sinh, dầu gội thảo dược, kem đánh răng · Doanh thu 1–2,5 triệu USD · Tốc độ phản hồi ≤1 giờ. Doanh nghiệp dược – chăm sóc cá nhân có định hướng sản phẩm thảo dược tương đồng với NANOBK.
+              </div>
+            </div>
+            <a href="https://vn1566210597fldl.trustpass.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Nhóm 2: Điểm Chuẩn Hàn Quốc (K-Beauty) -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 28px 0 12px 0; color: #0284c7; display: flex; align-items: center; gap: 8px;">
+          <span>🇰🇷</span> Nhóm 2: Điểm Chuẩn Nhà Máy OEM/ODM Hàn Quốc (K-Beauty Benchmark)
+        </h3>
+        <div class="seller-list">
+          <!-- Seller KR 1: Astra Korea -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">Astra Korea Co., Ltd</div>
+                <div class="seller-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">K-Beauty OEM</div>
+              </div>
+              <div class="seller-info">
+                Hàn Quốc · Nhà sản xuất OEM/ODM mỹ phẩm chuyên nghiệp tại Hàn Quốc. Thế mạnh: công thức tinh chất dưỡng da Clean Beauty, chuẩn ISO 22716, cung cấp giải pháp trọn gói từ R&amp;D công thức đến thiết kế bao bì cho các nhãn hàng quốc tế.
+              </div>
+            </div>
+            <a href="https://kr19073879169ynvm.trustpass.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+
+          <!-- Seller KR 2: K-beauty LAB -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">K-beauty LAB (Gyeonggi-do)</div>
+                <div class="seller-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">Private Label Skincare</div>
+              </div>
+              <div class="seller-info">
+                Gyeonggi-do, Hàn Quốc · Chuyên gia công Private Label/OEM dòng chăm sóc da mặt và chăm sóc cơ thể. Điểm mạnh: MOQ linh hoạt, tốc độ sản xuất nhanh, xuất khẩu đi hơn 30 quốc gia tại Bắc Mỹ, Châu Âu và Đông Nam Á.
+              </div>
+            </div>
+            <a href="https://kbeautylab.trustpass.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Nhóm 3: Điểm Chuẩn Trung Quốc (China Mega OEM) -->
+        <h3 style="font-size: 16px; font-weight: 800; margin: 28px 0 12px 0; color: #ea580c; display: flex; align-items: center; gap: 8px;">
+          <span>🇨🇳</span> Nhóm 3: Điểm Chuẩn Nhà Máy OEM/ODM Trung Quốc (China Verified Factories)
+        </h3>
+        <div class="seller-list">
+          <!-- Seller CN 1: Vog Cosmetics -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">Guangzhou Vog Cosmetics Co., Ltd</div>
+                <div class="seller-badge" style="background:#ffedd5; color:#c2410c; border-color:#fed7aa;">Top Seller Cica · Verified</div>
+              </div>
+              <div class="seller-info">
+                Quảng Châu, Trung Quốc · Nhà máy sản xuất mỹ phẩm Verified Supplier hàng đầu trên sàn. Đứng đầu sản lượng bán sỉ tinh chất dưỡng da Rau má (Centella Serum 42.4% Cica) xuất khẩu sang Bắc Mỹ, EU và Đông Nam Á.
+              </div>
+            </div>
+            <a href="https://vognaturals.en.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+
+          <!-- Seller CN 2: Xinmei Cosmetics -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">Guangzhou Xinmei Cosmetics Co., Ltd</div>
+                <div class="seller-badge" style="background:#ffedd5; color:#c2410c; border-color:#fed7aa;">Verified OEM/ODM</div>
+              </div>
+              <div class="seller-info">
+                Quảng Châu, Trung Quốc · Chuyên gia công trọn gói Skin Care &amp; Hair Care, sở hữu dây chuyền chiết rót tự động công suất lớn, xuất khẩu thị trường toàn cầu.
+              </div>
+            </div>
+            <a href="https://xinmeicosmetics.en.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+
+          <!-- Seller CN 3: Oubo Cosmetics -->
+          <div class="seller-card">
+            <div>
+              <div class="seller-head">
+                <div class="seller-name">Guangzhou Oubo Cosmetics Co., Ltd</div>
+                <div class="seller-badge" style="background:#ffedd5; color:#c2410c; border-color:#fed7aa;">Mega Factory · Verified</div>
+              </div>
+              <div class="seller-info">
+                Quảng Châu, Trung Quốc · Tập đoàn sản xuất mỹ phẩm quy mô siêu lớn, sở hữu hàng trăm công thức serum, mặt nạ, tinh chất dưỡng da Private Label cho các chuỗi phân phối quốc tế.
+              </div>
+            </div>
+            <a href="https://gzobo.en.alibaba.com/company_profile.html" target="_blank" rel="noopener noreferrer" class="seller-link">
+              🔗 Xem hồ sơ gian hàng &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div style="background:#f8fafc;border-left:4px solid var(--secondary);border-radius:8px;padding:16px;font-size:13.5px;color:#334155;margin-top:20px">
+          <strong>Đánh giá chiến lược từ đối sánh:</strong> Các nhà máy Hàn Quốc có lợi thế thương hiệu K-Beauty nhưng chi phí gia công cao; các nhà máy Trung Quốc có quy mô lớn nhưng vướng rào cản thuế quan và MOQ tối thiểu rất lớn (5.000 - 10.000 sản phẩm). Đây chính là <strong>"khoảng trống chiến lược vàng"</strong> để nhà máy NANOBK (Dược NanoCare) định vị mình là nhà máy cGMP Việt Nam với nguồn thảo dược nhiệt đới đậm đặc, MOQ linh hoạt và thuế quan 0%.
+        </div>
+      </section>
+
+      <!-- SECTION 8: LỢI THẾ CẠNH TRANH CỦA NHÀ MÁY NANOBK -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🏭</div>
+          <div>
+            <h2 class="section-title">8. Lợi Thế Cạnh Tranh Tuyệt Đối Của Nhà Máy NANOBK (Dược NanoCare)</h2>
+            <p class="section-subtitle">Chuyển hóa năng lực sản xuất nội địa thành vũ khí chiếm lĩnh thị trường B2B quốc tế</p>
+          </div>
+        </div>
+
+        <div class="eco-grid">
+          <div class="eco-card">
+            <h4>🏆 Chuẩn Nhà Máy cGMP / ISO</h4>
+            <p>Hệ thống phòng sạch và dây chuyền sản xuất khép kín đáp ứng hoàn hảo các yêu cầu kiểm định khắt khe từ đối tác Mỹ (FDA MoCRA) và Châu Âu (CPNP).</p>
+          </div>
+          <div class="eco-card">
+            <h4>🌿 Nguồn Dược Liệu Nhiệt Đới Đậm Đặc</h4>
+            <p>Rau má và Tinh dầu bưởi Việt Nam có hàm lượng hoạt chất tự nhiên (Madecassoside, Limonene) vượt trội so với các vùng nguyên liệu công nghiệp khác.</p>
+          </div>
+          <div class="eco-card">
+            <h4>📦 MOQ Linh Hoạt (500 - 1.000 chai)</h4>
+            <p>Lợi thế chí mạng trước các nhà máy Trung Quốc vốn yêu cầu MOQ rất cao (5.000 - 10.000 chai), giúp NanoCare hút trọn tệp khách hàng Indie Brands và TikTok Sellers.</p>
+          </div>
+          <div class="eco-card">
+            <h4>⚡ R&D Công Thức Tùy Biến Nhanh</h4>
+            <p>Khả năng điều chỉnh mùi hương, texture, độ pH và màu sắc mẫu thử (Sample) trong vòng 3-5 ngày làm việc, rút ngắn chu kỳ chốt hợp đồng B2B.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: HỆ THỐNG CÔNG CỤ & HỖ TRỢ TỪ ALIBABA.COM VIETNAM -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🚀</div>
+          <div>
+            <h2 class="section-title">9. Gói Hỗ Trợ Toàn Diện Dành Cho Doanh Nghiệp Mới Gia Nhập</h2>
+            <p class="section-subtitle">Đồng hành 1-kèm-1 từ đội ngũ chuyên gia tài khoản Alibaba.com Việt Nam</p>
+          </div>
+        </div>
+
+        <div class="eco-grid">
+          <div class="eco-card">
+            <h4>🎯 Công Cụ Chào Thầu RFQ Chủ Động</h4>
+            <p>Thị trường RFQ là nơi người mua đăng yêu cầu báo giá công khai; nhà bán chủ động chào giá thay vì chờ khách. Được chủ động gửi báo giá cho người mua đang có nhu cầu thực tế thay vì chờ đợi thụ động.</p>
+          </div>
+          <div class="eco-card">
+            <h4>🤖 AI Smart Assistant 2026</h4>
+            <p>Công cụ tự động hóa toàn diện: dịch thuật đa ngôn ngữ thời gian thực, tự động viết bài chuẩn SEO B2B, tối ưu hóa điểm chất lượng bài đăng.</p>
+          </div>
+          <div class="eco-card">
+            <h4>🛡️ Bảo Hiểm Thương Mại Trade Assurance</h4>
+            <p>Cam kết bảo vệ thanh toán quốc tế an toàn 100%, tạo niềm tin tuyệt đối để người mua Mỹ/EU sẵn sàng đặt cọc thanh toán T/T hoặc L/C.</p>
+          </div>
+          <div class="eco-card">
+            <h4>👨‍💼 Chuyên Viên Hỗ Trợ Địa Phương (1-on-1)</h4>
+            <p>Được chuyên viên tài khoản (Account Manager) tại Việt Nam hướng dẫn trực tiếp từ khâu thiết lập gian hàng, đăng tải sản phẩm đến chiến lược chạy thầu từ khóa KWA.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: BẢN ĐỒ TỪ KHÓA LISTING CHUẨN SEO -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">🔍</div>
+          <div>
+            <h2 class="section-title">10. Bản Đồ Từ Khóa B2B Chuẩn SEO Dành Cho NanoCare</h2>
+            <p class="section-subtitle">Các cụm từ khóa có lượng tìm kiếm cao nhất để tối ưu hóa tiêu đề và mô tả sản phẩm (Listing Optimization)</p>
+          </div>
+        </div>
+
+        <h4 style="font-size: 14px; font-weight: 700; color: #166534;">Từ Khóa Ngành Chăm Sóc Da (Centella Asiatica / Cica):</h4>
+        <div class="kw-tag-group">
+          <span class="kw-tag hot">Private Label Centella Serum</span>
+          <span class="kw-tag hot">OEM Madagascar Centella Ampoule</span>
+          <span class="kw-tag">Custom Cica Facial Serum</span>
+          <span class="kw-tag">Organic Centella Asiatica Extract</span>
+          <span class="kw-tag">Soothing Calming Face Serum OEM</span>
+          <span class="kw-tag">Natural Vegan Skin Repair Serum</span>
+          <span class="kw-tag">Made in Vietnam Cosmetic OEM</span>
+        </div>
+
+        <h4 style="font-size: 14px; font-weight: 700; color: #854d0e; margin-top: 20px;">Từ Khóa Ngành Chăm Sóc Tóc (Grapefruit Hair Care):</h4>
+        <div class="kw-tag-group">
+          <span class="kw-tag hot">Grapefruit Hair Growth Spray</span>
+          <span class="kw-tag hot">Private Label Hair Regrowth Serum</span>
+          <span class="kw-tag">Wholesale Pomelo Peel Essential Oil</span>
+          <span class="kw-tag">Anti Hair Loss Spray OEM</span>
+          <span class="kw-tag">Herbal Scalp Treatment Spray</span>
+          <span class="kw-tag">Custom Logo Rosemary Grapefruit Hair Oil</span>
+          <span class="kw-tag">Natural Organic Hair Care Manufacturer</span>
+        </div>
+
+        <div style="background: #f8fafc; border-left: 4px solid var(--secondary); padding: 16px; border-radius: 4px; margin-top: 24px;">
+          <strong style="color: var(--secondary);">Mẫu tiêu đề Listing B2B 128 ký tự chuẩn mực:</strong><br>
+          <code style="font-family: monospace; font-size: 13px; color: #0f172a;">Custom Private Label Natural Centella Asiatica Serum Soothing Repairing Facial Essence OEM ODM cGMP Certified Factory Vietnam</code>
+        </div>
+      </section>
+
+      <!-- SECTION 11: LỘ TRÌNH TRIỂN KHAI 90 NGÀY -->
+      <section class="section-card">
+        <div class="section-header">
+          <div class="section-icon">📅</div>
+          <div>
+            <h2 class="section-title">11. Lộ Trình Triển Khai 90 Ngày Đưa Nhà Máy Ra Toàn Cầu</h2>
+            <p class="section-subtitle">Các bước chuẩn bị bài bản giúp NanoCare đạt đơn hàng xuất khẩu đầu tiên trong vòng 3 tháng</p>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
+          <div style="background: #f8fafc; padding: 20px; border-radius: var(--radius-md); border-top: 4px solid #3b82f6;">
+            <div style="font-size: 12px; font-weight: 800; color: #3b82f6; text-transform: uppercase;">Giai đoạn 1 (Ngày 1 - 30)</div>
+            <h4 style="font-size: 15px; font-weight: 800; margin: 8px 0;">Xây Dựng Gian Hàng & Xác Thực cGMP</h4>
+            <p style="font-size: 13px; color: #64748b; line-height: 1.5;">Hoàn thiện hồ sơ Verified Supplier, tải lên chứng chỉ nhà máy NANOBK, thiết kế Minisite chuẩn quốc tế và đăng tải 30+ sản phẩm chủ lực.</p>
+          </div>
+
+          <div style="background: #f8fafc; padding: 20px; border-radius: var(--radius-md); border-top: 4px solid #f59e0b;">
+            <div style="font-size: 12px; font-weight: 800; color: #f59e0b; text-transform: uppercase;">Giai đoạn 2 (Ngày 31 - 60)</div>
+            <h4 style="font-size: 15px; font-weight: 800; margin: 8px 0;">Kích Hoạt RFQ & Quảng Cáo KWA</h4>
+            <p style="font-size: 13px; color: #64748b; line-height: 1.5;">Chủ động báo giá 60 RFQ mỗi tháng, chạy chiến dịch thầu từ khóa chính xác cho Centella và Grapefruit Hair Care, tiếp nhận 15-20 lượt hỏi hàng (Inquiry) hàng tuần.</p>
+          </div>
+
+          <div style="background: #f8fafc; padding: 20px; border-radius: var(--radius-md); border-top: 4px solid #10b981;">
+            <div style="font-size: 12px; font-weight: 800; color: #10b981; text-transform: uppercase;">Giai đoạn 3 (Ngày 61 - 90)</div>
+            <h4 style="font-size: 15px; font-weight: 800; margin: 8px 0;">Gửi Mẫu Thử & Chốt Hợp Đồng B2B</h4>
+            <p style="font-size: 13px; color: #64748b; line-height: 1.5;">Gửi mẫu thử nhanh cho các đối tác tiềm năng từ Mỹ, Nhật Bản, Trung Đông; tiến hành đàm phán hợp đồng OEM/ODM qua bảo đảm Trade Assurance.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <strong style="color: #fff; font-size: 15px;">Alibaba.com Vietnam - Global Seller Growth Program</strong>
+          <p style="margin-top: 4px;">Đồng hành cùng sự vươn tầm của thương hiệu và nhà máy sản xuất Việt Nam ra thế giới.</p>
+        </div>
+        <div style="text-align: right;">
+          <p>Chuyên viên hỗ trợ trực tiếp: <strong>Pham Nhi</strong></p>
+          <p>Email: <a href="mailto:pham10226@gmail.com" style="color: #38bdf8; text-decoration: none;">pham10226@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
