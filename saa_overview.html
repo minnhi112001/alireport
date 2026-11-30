@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alibaba.com SAA - Bạch Thư Giải Pháp Trí Tuệ Nhân Tạo Thương Mại B2B</title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    :root {
+      --primary: #FF6A00;
+      --primary-dark: #E55E00;
+      --primary-light: #FFF0E6;
+      --primary-gradient: linear-gradient(135deg, #FF6A00 0%, #FF8A24 100%);
+      --dark-navy: #0B1120;
+      --secondary: #1E293B;
+      --secondary-light: #334155;
+      --accent-blue: #2563EB;
+      --accent-blue-light: #EFF6FF;
+      --accent-emerald: #059669;
+      --accent-emerald-light: #ECFDF5;
+      --accent-purple: #7C3AED;
+      --accent-purple-light: #F5F3FF;
+      --bg-page: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --border-color: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+      --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.06);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      background: var(--primary-gradient);
+      color: white;
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-sm);
+      letter-spacing: -0.5px;
+      box-shadow: 0 2px 6px rgba(255, 106, 0, 0.3);
+    }
+
+    .brand-text {
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--dark-navy);
+      letter-spacing: -0.5px;
+    }
+
+    .brand-text span {
+      color: var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-tag {
+      background: var(--dark-navy);
+      color: white !important;
+      padding: 0.55rem 1.25rem;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at top right, #FFF7ED 0%, #FFFFFF 60%, #F8FAFC 100%);
+      border: 1px solid #FED7AA;
+      border-radius: var(--radius-lg);
+      padding: 4.5rem 3rem;
+      margin-bottom: 3.5rem;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 0.45rem 1.15rem;
+      border-radius: var(--radius-full);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      border: 1px solid #FFEDD5;
+    }
+
+    .hero h1 {
+      font-size: 3.1rem;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--dark-navy);
+      margin-bottom: 1.5rem;
+      letter-spacing: -1.5px;
+      max-width: 950px;
+    }
+
+    .hero h1 span {
+      background: var(--primary-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.18rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 860px;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .metric-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .metric-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--primary-gradient);
+    }
+
+    .metric-val {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 0.35rem;
+      letter-spacing: -1px;
+    }
+
+    .metric-val span {
+      color: var(--primary);
+    }
+
+    .metric-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Section Styling */
+    .section {
+      margin-bottom: 5rem;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: #E2E8F0;
+      color: var(--secondary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.35rem 0.95rem;
+      border-radius: var(--radius-full);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.85rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 1rem;
+      letter-spacing: -0.75px;
+    }
+
+    .section-header p {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Evolution Stage */
+    .evolution-wrapper {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+    }
+
+    .evolution-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      position: relative;
+    }
+
+    .evolution-card {
+      background: var(--bg-page);
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .evolution-card.highlight {
+      background: #FFFDF9;
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .evolution-era {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .evolution-card.highlight .evolution-era {
+      color: var(--primary);
+    }
+
+    .evolution-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 1rem;
+    }
+
+    .evolution-desc {
+      font-size: 0.92rem;
+      color: var(--secondary-light);
+      line-height: 1.6;
+    }
+
+    /* 5 Leak Points */
+    .leak-container {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.25rem;
+    }
+
+    .leak-item {
+      background: white;
+      border-radius: var(--radius-md);
+      padding: 1.75rem 1.25rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .leak-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #FDBA74;
+    }
+
+    .leak-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--dark-navy);
+      color: white;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+    }
+
+    .leak-icon {
+      font-size: 2.2rem;
+      color: #EF4444;
+      margin-bottom: 1rem;
+    }
+
+    .leak-item h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .leak-issue {
+      font-size: 0.85rem;
+      color: #DC2626;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      min-height: 48px;
+    }
+
+    .leak-fix {
+      background: var(--accent-emerald-light);
+      color: var(--accent-emerald);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.6rem 0.5rem;
+      border-radius: var(--radius-sm);
+      border: 1px dashed #A7F3D0;
+    }
+
+    /* 4 Core Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .pillar-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pillar-card:hover {
+      box-shadow: var(--shadow-xl);
+      border-color: var(--primary);
+    }
+
+    .pillar-header {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pillar-icon-box {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .p-blue { background: var(--accent-blue-light); color: var(--accent-blue); }
+    .p-emerald { background: var(--accent-emerald-light); color: var(--accent-emerald); }
+    .p-purple { background: var(--accent-purple-light); color: var(--accent-purple); }
+    .p-orange { background: var(--primary-light); color: var(--primary); }
+
+    .pillar-title h3 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+    }
+
+    .pillar-title p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .pillar-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .pillar-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.94rem;
+      color: var(--secondary-light);
+    }
+
+    .pillar-points li i {
+      color: var(--accent-emerald);
+      margin-top: 4px;
+      font-size: 0.9rem;
+    }
+
+    /* Comparison Table */
+    .compare-container {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    th {
+      background: var(--bg-page);
+      font-weight: 800;
+      color: var(--dark-navy);
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    th:first-child { border-top-left-radius: var(--radius-md); }
+    th:last-child { border-top-right-radius: var(--radius-md); }
+
+    td {
+      font-size: 0.94rem;
+      color: var(--secondary-light);
+    }
+
+    .col-saa {
+      background: #FFF7ED;
+      font-weight: 600;
+      color: var(--primary-dark);
+      border-left: 2px solid #FED7AA;
+      border-right: 2px solid #FED7AA;
+    }
+
+    th.col-saa-head {
+      background: #FFEDD5;
+      color: var(--primary-dark);
+      border-left: 2px solid #FED7AA;
+      border-right: 2px solid #FED7AA;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .icon-pass { color: var(--accent-emerald); font-weight: 700; margin-right: 0.35rem; }
+    .icon-fail { color: #DC2626; font-weight: 700; margin-right: 0.35rem; }
+
+    /* 27 Prompt Library Showcase */
+    .prompt-library {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+    }
+
+    .prompt-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.25rem;
+    }
+
+    .p-tab {
+      background: var(--bg-page);
+      border: 1px solid var(--border-color);
+      padding: 0.65rem 1.15rem;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .p-tab:hover {
+      background: #E2E8F0;
+      color: var(--dark-navy);
+    }
+
+    .p-tab.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+      box-shadow: 0 2px 10px rgba(255, 106, 0, 0.3);
+    }
+
+    .step-panel {
+      display: none;
+    }
+
+    .step-panel.active {
+      display: block;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .step-banner {
+      background: linear-gradient(90deg, #FFF7ED 0%, #FFFFFF 100%);
+      padding: 1.25rem 1.75rem;
+      border-radius: var(--radius-md);
+      border-left: 5px solid var(--primary);
+      margin-bottom: 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .step-banner h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+    }
+
+    .step-banner span {
+      background: white;
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      border: 1px solid #FED7AA;
+    }
+
+    .prompts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .p-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+
+    .p-box:hover {
+      border-color: #FDBA74;
+      background: white;
+      box-shadow: var(--shadow-md);
+    }
+
+    .p-code {
+      display: inline-block;
+      background: var(--dark-navy);
+      color: white;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 0.75rem;
+    }
+
+    .p-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .p-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+      line-height: 1.5;
+    }
+
+    .p-text {
+      background: white;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: #1E293B;
+      line-height: 1.5;
+      margin-bottom: 1rem;
+      max-height: 110px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+
+    .p-copy-btn {
+      align-self: flex-end;
+      background: white;
+      border: 1px solid var(--border-color);
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .p-copy-btn:hover {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border-color: #FED7AA;
+    }
+
+    /* Framework SOP */
+    .rhythm-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .rhythm-box {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .rhythm-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+    }
+
+    .pill-daily { background: var(--accent-blue-light); color: var(--accent-blue); }
+    .pill-weekly { background: var(--accent-purple-light); color: var(--accent-purple); }
+    .pill-monthly { background: var(--accent-emerald-light); color: var(--accent-emerald); }
+
+    .rhythm-box h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 1.25rem;
+    }
+
+    .rhythm-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .rhythm-items li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.92rem;
+      color: var(--secondary-light);
+    }
+
+    .rhythm-items li i {
+      color: var(--primary);
+      margin-top: 4px;
+      font-size: 0.85rem;
+    }
+
+    /* Technical Architecture & Security */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .tech-card {
+      background: white;
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tech-icon {
+      font-size: 1.85rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .tech-card h4 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .tech-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark-navy);
+      color: white;
+      padding: 4.5rem 1.5rem 2.5rem;
+      margin-top: 5rem;
+    }
+
+    .footer-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3.5rem;
+      padding-bottom: 3.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-col h3 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-col h3 span {
+      color: var(--primary);
+    }
+
+    .footer-col p {
+      color: #94A3B8;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-col h4 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+      color: white;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .footer-links li a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links li a:hover {
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      max-width: 1280px;
+      margin: 2rem auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #64748B;
+      font-size: 0.88rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero h1 { font-size: 2.4rem; }
+      .hero-metrics { grid-template-columns: repeat(2, 1fr); }
+      .evolution-grid { grid-template-columns: 1fr; }
+      .leak-container { grid-template-columns: repeat(2, 1fr); }
+      .pillars-grid { grid-template-columns: 1fr; }
+      .prompts-grid { grid-template-columns: 1fr; }
+      .rhythm-container { grid-template-columns: 1fr; }
+      .tech-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <div class="logo-badge">SAA</div>
+        <div class="brand-text">Alibaba.com <span>Smart Assistant</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#overview">Tổng Quan</a></li>
+        <li><a href="#conversion-funnel">Tối Ưu Phễu B2B</a></li>
+        <li><a href="#capabilities">Kiến Trúc Năng Lực</a></li>
+        <li><a href="#sop-roadmap">SOP 8 Giai Đoạn</a></li>
+        <li><a href="#matrix">Ma Trận Cạnh Tranh</a></li>
+        <li><a href="#framework">Khung Vận Hành</a></li>
+        <li><span class="nav-tag">Bạch Thư AI B2B</span></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section class="hero" id="overview">
+      <div class="hero-badge">
+        <i class="fa-solid fa-sparkles"></i> Nền Tảng Trí Tuệ Nhân Tạo Tự Hành Cho Doanh Nghiệp Xuất Khẩu B2B
+      </div>
+      <h1>Giải Pháp Trí Tuệ Nhân Tạo <span>Smart Assistant Agent (SAA)</span></h1>
+      <p class="hero-subtitle">
+        Hệ thống AI Agent chuyên sâu được tích hợp nguyên bản vào My Alibaba (MA), kế thừa kho dữ liệu thương mại 27 năm từ Alibaba.com. Tự động hóa toàn diện quy trình vận hành gian hàng, tối ưu hóa điểm chất lượng bài đăng, xử lý hỏi hàng thông minh 24/7 và gia tăng chuyển đổi đơn hàng xuất khẩu quốc tế.
+      </p>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <div class="metric-val">27<span>+</span> Năm</div>
+          <div class="metric-title">Dữ Liệu Giao Dịch B2B Độc Quyền</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">50<span>M+</span></div>
+          <div class="metric-title">Người Mua Toàn Cầu Đang Hoạt Động</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">130<span>M+</span></div>
+          <div class="metric-title">Hồ Sơ Đơn Hàng Thực Nghiệm</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">24<span>/7</span></div>
+          <div class="metric-title">Trung Tâm Tác Vụ Tự Động Hóa</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evolution Model: H2H -> Human+AI -> A2A -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-tag">Xu Hướng Công Nghệ</div>
+        <h2>Sự Chuyển Dịch Mô Hình Thương Mại Toàn Cầu</h2>
+        <p>Thương mại xuyên biên giới bước vào kỷ nguyên tự động hóa tương tác giữa các hệ thống AI thông minh</p>
+      </div>
+
+      <div class="evolution-wrapper">
+        <div class="evolution-grid">
+          <div class="evolution-card">
+            <div class="evolution-era"><i class="fa-solid fa-clock-rotate-left"></i> 1999 – 2023</div>
+            <div class="evolution-title">Giai Đoạn H2H (Human-to-Human)</div>
+            <div class="evolution-desc">
+              Toàn bộ quy trình từ tìm kiếm sản phẩm, gửi thư hỏi hàng đến đàm phán hợp đồng đều thực hiện thủ công. Bị giới hạn bởi thời gian, rào cản ngôn ngữ và độ trễ do khác biệt múi giờ.
+            </div>
+          </div>
+
+          <div class="evolution-card">
+            <div class="evolution-era"><i class="fa-solid fa-microchip"></i> 2024 – 2025</div>
+            <div class="evolution-title">Giai Đoạn Human + AI Copilot</div>
+            <div class="evolution-desc">
+              Con người bắt đầu ứng dụng AI rời rạc để hỗ trợ soạn thảo nội dung, tạo ảnh và dịch thuật. Tuy nhiên quy trình vẫn phân mảnh, phụ thuộc vào thao tác thủ công liên tục của nhân sự.
+            </div>
+          </div>
+
+          <div class="evolution-card highlight">
+            <div class="evolution-era"><i class="fa-solid fa-bolt"></i> 2026+ Đột Phá</div>
+            <div class="evolution-title">Kỷ Nguyên A2A (Agent-to-Agent)</div>
+            <div class="evolution-desc">
+              Người mua toàn cầu sử dụng AI Agent (như Accio) để tự động hóa tìm nguồn hàng và sàng lọc nhà cung cấp; Doanh nghiệp bán hàng sử dụng SAA để tự động tiếp nhận, chào giá và chốt đơn 24/7.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Conversion Leak Points -->
+    <section class="section" id="conversion-funnel">
+      <div class="section-header">
+        <div class="section-tag">Tối Ưu Phễu Chuyển Đổi</div>
+        <h2>Giải Quyết 5 Điểm Nghẽn Thất Thoát Doanh Thu B2B</h2>
+        <p>SAA nhận diện và khắc phục toàn diện các lỗ hổng chuyển đổi trong hành trình mua hàng quốc tế</p>
+      </div>
+
+      <div class="leak-container">
+        <div class="leak-item">
+          <div>
+            <div class="leak-num">1</div>
+            <div class="leak-icon"><i class="fa-solid fa-chart-line-down"></i></div>
+            <h4>Lưu Lượng</h4>
+            <div class="leak-issue">Từ khóa chưa khớp xu hướng tìm kiếm, thiếu phân phối theo vị trí địa lý mục tiêu (GEO).</div>
+          </div>
+          <div class="leak-fix">SAA phân tích từ khóa hot & tối ưu hóa xếp hạng SEO/GEO</div>
+        </div>
+
+        <div class="leak-item">
+          <div>
+            <div class="leak-num">2</div>
+            <div class="leak-icon"><i class="fa-solid fa-box-open"></i></div>
+            <h4>Sản Phẩm</h4>
+            <div class="leak-issue">Hình ảnh đơn điệu, thiếu video kiểm thử công năng, thông số kỹ thuật chưa đạt chuẩn B2B.</div>
+          </div>
+          <div class="leak-fix">AI Visual Studio nâng cấp hình ảnh/video & đạt điểm 4.5+ sao</div>
+        </div>
+
+        <div class="leak-item">
+          <div>
+            <div class="leak-num">3</div>
+            <div class="leak-icon"><i class="fa-solid fa-comment-slash"></i></div>
+            <h4>Hỏi Hàng</h4>
+            <div class="leak-issue">Độ trễ phản hồi cao do lệch múi giờ, nội dung trả lời chung chung thiếu định hướng chốt sales.</div>
+          </div>
+          <div class="leak-fix">Phản hồi tự động 24/7 & phân tích chiều sâu hồ sơ Buyer</div>
+        </div>
+
+        <div class="leak-item">
+          <div>
+            <div class="leak-num">4</div>
+            <div class="leak-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h4>Báo Giá</h4>
+            <div class="leak-issue">Bỏ lỡ cơ hội thầu RFQ công khai, cấu trúc định giá phân tầng chưa đủ sức cạnh tranh.</div>
+          </div>
+          <div class="leak-fix">Tự động quét & khớp lệnh báo giá RFQ chuẩn xác trong vài giây</div>
+        </div>
+
+        <div class="leak-item">
+          <div>
+            <div class="leak-num">5</div>
+            <div class="leak-icon"><i class="fa-solid fa-handshake-slash"></i></div>
+            <h4>Chốt Đơn</h4>
+            <div class="leak-issue">Thiếu quy trình bám đuổi (Follow-up) sau báo giá, bỏ quên tệp khách hàng tiềm năng trong quá khứ.</div>
+          </div>
+          <div class="leak-fix">Kích hoạt chuỗi tin nhắn bám đuổi & tái nuôi dưỡng khách cũ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Capabilities -->
+    <section class="section" id="capabilities">
+      <div class="section-header">
+        <div class="section-tag">Kiến Trúc Năng Lực</div>
+        <h2>4 Trụ Cột Năng Lực Tác Vụ Cốt Lõi</h2>
+        <p>Hệ sinh thái công nghệ đồng bộ giúp doanh nghiệp tự động hóa toàn diện quy trình vận hành xuất khẩu</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1 -->
+        <div class="pillar-card">
+          <div class="pillar-header">
+            <div class="pillar-icon-box p-blue">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <div class="pillar-title">
+              <h3>Đăng Bài Chuẩn SEO & AI Visual Studio</h3>
+              <p>Nâng chuẩn hiển thị & chất lượng bài đăng chuẩn B2B quốc tế</p>
+            </div>
+          </div>
+          <ul class="pillar-points">
+            <li><i class="fa-solid fa-circle-check"></i> Chuyển đổi bối cảnh hình ảnh sang không gian thương mại Âu/Mỹ trong 3 giây.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Tự động tạo video 15-30s giới thiệu công năng và kiểm thử độ bền sản phẩm.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Tối ưu cấu trúc tiêu đề chuẩn SEO B2B kết hợp từ khóa ngách và thuộc tính cốt lõi.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Chẩn đoán và nâng điểm chất lượng bài đăng (Product Quality Score) lên trên 4.5 sao.</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="pillar-card">
+          <div class="pillar-header">
+            <div class="pillar-icon-box p-emerald">
+              <i class="fa-solid fa-comments-dollar"></i>
+            </div>
+            <div class="pillar-title">
+              <h3>Giao Tiếp Hỏi Hàng & Nhận Diện Khách Tiềm Năng</h3>
+              <p>Phản hồi thông minh tức thì & sàng lọc tệp người mua giá trị cao</p>
+            </div>
+          </div>
+          <ul class="pillar-points">
+            <li><i class="fa-solid fa-circle-check"></i> Duy trì trạng thái trực chat và phản hồi tự động 24/7/365, xóa bỏ rào cản lệch múi giờ.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Phân tích hành vi, quy mô và lịch sử mua sắm của Buyer để nhận diện khách VIP.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Tự động gợi ý câu trả lời đàm phán giá và giải quyết các rào cản kỹ thuật phức tạp.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Hỗ trợ giao tiếp đa ngôn ngữ chuẩn xác (Anh, Đức, Pháp, Tây Ban Nha, Nhật, Hàn...).</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="pillar-card">
+          <div class="pillar-header">
+            <div class="pillar-icon-box p-purple">
+              <i class="fa-solid fa-bullseye-arrow"></i>
+            </div>
+            <div class="pillar-title">
+              <h3>Khai Thác Cơ Hội & Đấu Thầu RFQ Tự Động</h3>
+              <p>Chủ động tìm kiếm và chinh phục các hợp đồng thầu quốc tế</p>
+            </div>
+          </div>
+          <ul class="pillar-points">
+            <li><i class="fa-solid fa-circle-check"></i> Tự động quét và khớp lệnh các yêu cầu báo giá RFQ công khai phù hợp nhất mỗi ngày.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Soạn thảo thư báo giá (Quotation Letter) chuyên nghiệp, tối ưu điều khoản thương mại.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Thiết lập chuỗi bám đuổi (Follow-up) tự động đa bước khi khách hàng chưa phản hồi.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Đề xuất chiến lược chào giá cạnh tranh dựa trên dữ liệu giá sàn thị trường thực tế.</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="pillar-card">
+          <div class="pillar-header">
+            <div class="pillar-icon-box p-orange">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <div class="pillar-title">
+              <h3>Chẩn Đoán Vận Hành & Báo Cáo Sức Khỏe Gian Hàng</h3>
+              <p>Ra quyết định kinh doanh dựa trên phân tích dữ liệu thực tế</p>
+            </div>
+          </div>
+          <ul class="pillar-points">
+            <li><i class="fa-solid fa-circle-check"></i> Báo cáo tổng thể sức khỏe gian hàng định kỳ hàng tuần, chỉ rõ điểm nghẽn lưu lượng.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Phân tích thị trường xuất khẩu trọng điểm và cập nhật động thái đối thủ dẫn đầu.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Tự động phát hiện và gợi ý danh sách từ khóa tìm kiếm tăng trưởng nóng.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Cấu hình lịch tác vụ định kỳ tự động chạy ngầm mà không cần can thiệp thủ công.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Matrix -->
+    <section class="section" id="matrix">
+      <div class="section-header">
+        <div class="section-tag">Ma Trận Năng Lực</div>
+        <h2>So Sánh Năng Lực Giải Pháp Với Các Công Cụ Phổ Thông</h2>
+        <p>Sự khác biệt vượt trội giữa AI nhúng chuyên sâu B2B và các công cụ AI bên ngoài</p>
+      </div>
+
+      <div class="compare-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Tiêu Chí So Sánh</th>
+              <th class="col-saa-head">Alibaba SAA (Smart Assistant)</th>
+              <th>Mô Hình Ngôn Ngữ Chung (ChatGPT/Claude)</th>
+              <th>Phần Mềm ERP Ngoài</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cơ Sở Dữ Liệu</strong></td>
+              <td class="col-saa">Độc quyền 27 năm dữ liệu giao dịch B2B từ Alibaba.com, giá thực tế và xu hướng người mua</td>
+              <td>Dữ liệu công khai trên Internet, không có dữ liệu giao dịch thương mại nội bộ</td>
+              <td>Chỉ có dữ liệu do người dùng tự nhập thủ công vào hệ thống</td>
+            </tr>
+            <tr>
+              <td><strong>Tích Hợp Hệ Thống</strong></td>
+              <td class="col-saa"><span class="icon-pass">✓</span> Nhúng trực tiếp 100% trong My Alibaba (MA), đọc và ghi dữ liệu tức thì</td>
+              <td><span class="icon-fail">✗</span> Tách rời hoàn toàn, phải Copy & Paste thủ công</td>
+              <td>Phải qua cổng kết nối API hạn chế, nguy cơ phát sinh lỗi đồng bộ</td>
+            </tr>
+            <tr>
+              <td><strong>Thực Thi Tác Vụ Tự Động</strong></td>
+              <td class="col-saa"><span class="icon-pass">✓</span> Tự đăng bài, tạo video, trả lời chat và gửi báo giá RFQ tự động</td>
+              <td><span class="icon-fail">✗</span> Chỉ tạo văn bản/ý tưởng, không thể thao tác trên gian hàng</td>
+              <td>Chỉ lên lịch đăng bài đơn giản, không có AI đàm phán thông minh</td>
+            </tr>
+            <tr>
+              <td><strong>Bảo Mật Thông Tin</strong></td>
+              <td class="col-saa"><span class="icon-pass">✓</span> Chuẩn bảo mật cấp cao nhất của Tập đoàn Alibaba</td>
+              <td>Nguy cơ rò rỉ dữ liệu mật khi đưa thông tin lên máy chủ công cộng</td>
+              <td>Phụ thuộc vào mức độ bảo mật của nhà cung cấp phần mềm nhỏ lẻ</td>
+            </tr>
+            <tr>
+              <td><strong>Độ Tương Thích & Hỗ Trợ</strong></td>
+              <td class="col-saa"><span class="icon-pass">✓</span> Được hỗ trợ chính hãng, tự động tương thích với thuật toán mới của sàn</td>
+              <td>Tự nghiên cứu cách viết Prompt, không có hỗ trợ kỹ thuật chuyên biệt</td>
+              <td>Dễ bị gián đoạn hoạt động mỗi khi Alibaba cập nhật giao diện/thuật toán</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 27 Prompt SOP Roadmap (Interactive) -->
+    <section class="section" id="sop-roadmap">
+      <div class="section-header">
+        <div class="section-tag">Quy Trình Chuẩn Hóa</div>
+        <h2>Bản Đồ 27 Prompt SOP Vận Hành Gian Hàng (8 Giai Đoạn)</h2>
+        <p>Quy trình tác nghiệp chuẩn hóa giúp khai thác tối đa năng lực tự động hóa của SAA</p>
+      </div>
+
+      <div class="prompt-library">
+        <!-- Navigation Tabs -->
+        <div class="prompt-nav">
+          <button class="p-tab active" onclick="switchPromptStep(1)"><i class="fa-solid fa-stethoscope"></i> GĐ1: Chẩn Đoán (01-04)</button>
+          <button class="p-tab" onclick="switchPromptStep(2)"><i class="fa-solid fa-chart-pie"></i> GĐ2: Thị Trường (05-07)</button>
+          <button class="p-tab" onclick="switchPromptStep(3)"><i class="fa-solid fa-boxes-stacked"></i> GĐ3: Chiến Lược SP (08-09)</button>
+          <button class="p-tab" onclick="switchPromptStep(4)"><i class="fa-solid fa-cloud-arrow-up"></i> GĐ4: Đăng & Tối Ưu (10-16)</button>
+          <button class="p-tab" onclick="switchPromptStep(5)"><i class="fa-solid fa-earth-americas"></i> GĐ5: GEO & Traffic (17-18)</button>
+          <button class="p-tab" onclick="switchPromptStep(6)"><i class="fa-solid fa-comments"></i> GĐ6: Khách Hàng (19-22)</button>
+          <button class="p-tab" onclick="switchPromptStep(7)"><i class="fa-solid fa-handshake"></i> GĐ7: RFQ & Chốt Đơn (23-24)</button>
+          <button class="p-tab" onclick="switchPromptStep(8)"><i class="fa-solid fa-arrows-rotate"></i> GĐ8: Rà Soát (25-27)</button>
+        </div>
+
+        <!-- Step 1 -->
+        <div id="p-step-1" class="step-panel active">
+          <div class="step-banner">
+            <h3>Giai Đoạn 1: Chẩn Đoán Vận Hành & Phân Tích Chỉ Số Cơ Bản</h3>
+            <span>Prompts 01 – 04</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 01</span>
+                <div class="p-name">Báo Cáo Sức Khỏe Gian Hàng Định Kỳ</div>
+                <div class="p-desc">Tổng hợp chỉ số hiển thị, click, hỏi hàng và so sánh với tuần trước.</div>
+                <div class="p-text" id="pr1">Hãy phân tích dữ liệu vận hành gian hàng của tôi trong 7 ngày qua. Chỉ ra các chỉ số: Số lượt hiển thị (Impression), Số lượt nhấp (Click), Tỷ lệ CTR, Số lượng Hỏi hàng (Inquiries). So sánh với 7 ngày trước đó và đưa ra 3 điểm cần khắc phục ngay.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr1')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 02</span>
+                <div class="p-name">Phát Hiện Điểm Nghẽn Phễu Chuyển Đổi</div>
+                <div class="p-desc">Tìm ra khâu khiến khách hàng rời bỏ nhiều nhất trong hành trình mua sắm.</div>
+                <div class="p-text" id="pr2">Dựa trên dữ liệu 30 ngày qua, hãy vẽ phễu chuyển đổi từ: Hiển thị -> Nhấp chuột -> Hỏi hàng -> Báo giá -> Chốt đơn. Điểm rò rỉ lớn nhất đang nằm ở bước nào và đề xuất giải pháp kỹ thuật cụ thể để cải thiện tỷ lệ chuyển đổi đó?</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr2')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 03</span>
+                <div class="p-name">Lọc Sản Phẩm Kém Hiệu Quả (Zombie Products)</div>
+                <div class="p-desc">Liệt kê danh sách các sản phẩm không có tương tác để tối ưu hoặc thay thế.</div>
+                <div class="p-text" id="pr3">Hãy liệt kê top 10 sản phẩm có lượt hiển thị dưới 50 và 0 lượt click trong 60 ngày qua. Phân tích nguyên nhân (tiêu đề, hình ảnh, giá cả hay ngành hàng) và đề xuất: nên tối ưu lại hay xóa đi đăng mới?</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr3')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 04</span>
+                <div class="p-name">Đối Soát Chỉ Số Với Top 10 Ngành Hàng</div>
+                <div class="p-desc">Đánh giá vị thế cạnh tranh so với mức trung bình của nhóm dẫn đầu ngành.</div>
+                <div class="p-text" id="pr4">So sánh các chỉ số vận hành chính của gian hàng tôi với mức trung bình của Top 10% nhà bán hàng dẫn đầu trong ngành hàng [Tên ngành hàng]. Tôi đang thua kém ở những chỉ số nào nhất?</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr4')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="p-step-2" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 2: Phân Tích Thị Trường & Khai Thác Cơ Hội Ngách</h3>
+            <span>Prompts 05 – 07</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 05</span>
+                <div class="p-name">Nghiên Cứu Xu Hướng Từ Khóa Tăng Trưởng Nóng</div>
+                <div class="p-desc">Tìm kiếm từ khóa có lượng truy vấn tăng trưởng đột biến trong 90 ngày.</div>
+                <div class="p-text" id="pr5">Hãy tìm 20 từ khóa tìm kiếm tăng trưởng nhanh nhất (Trending Keywords) trong 90 ngày qua thuộc danh mục [Tên sản phẩm] tại thị trường [Mỹ/Châu Âu/Đông Nam Á]. Phân loại theo từ khóa chính, từ khóa dài và thuộc tính sản phẩm.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr5')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 06</span>
+                <div class="p-name">Phân Tích Cạnh Tranh Đối Thủ Trực Tiếp</div>
+                <div class="p-desc">Mổ xẻ chiến lược sản phẩm, phân tầng giá và chứng chỉ của đối thủ top đầu.</div>
+                <div class="p-text" id="pr6">Hãy phân tích 3 nhà bán hàng đối thủ hàng đầu trong ngành [Tên ngành hàng]. Đánh giá: Cách họ đặt tiêu đề, cấu trúc khung giá (Tiered Pricing), MOQ, và các chứng chỉ chất lượng họ đang làm nổi bật.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr6')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 07</span>
+                <div class="p-name">Phát Hiện Thị Trường Ngách (Blue Ocean)</div>
+                <div class="p-desc">Tìm phân khúc sản phẩm có nhu cầu cao nhưng ít nhà cung cấp đáp ứng.</div>
+                <div class="p-text" id="pr7">Trong ngành hàng [Tên ngành], hãy chỉ ra 3 phân khúc ngách (Niche Markets) đang có tỷ lệ người mua tìm kiếm cao nhưng số lượng nhà cung cấp phản hồi còn thấp. Doanh nghiệp Việt Nam có thể tận dụng lợi thế gì ở các ngách này?</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr7')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div id="p-step-3" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 3: Hoạch Định Ma Trận Danh Mục & Chiến Lược Giá</h3>
+            <span>Prompts 08 – 09</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 08</span>
+                <div class="p-name">Thiết Lập Ma Trận Sản Phẩm B2B Chuẩn</div>
+                <div class="p-desc">Cơ cấu nhóm sản phẩm phễu hút khách, nhóm chủ lực và nhóm lợi nhuận cao.</div>
+                <div class="p-text" id="pr8">Dựa trên danh sách sản phẩm hiện tại của tôi, hãy tư vấn cách phân bổ ma trận sản phẩm chuẩn: 20% Sản phẩm phễu hút khách (Traffic Driver), 60% Sản phẩm chủ lực (Core Products) và 20% Sản phẩm lợi nhuận cao (High-Margin).</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr8')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 09</span>
+                <div class="p-name">Chiến Lược Định Giá Phân Tầng & Tối Ưu MOQ</div>
+                <div class="p-desc">Tối ưu mức MOQ và khoảng giá linh hoạt theo từng mốc số lượng.</div>
+                <div class="p-text" id="pr9">Tôi muốn bán sản phẩm [Tên sản phẩm] với giá vốn [Giá vốn]. Hãy đề xuất bảng giá phân tầng (FOB) theo các mốc số lượng (MOQ: 100, 500, 1000, 5000 chiếc) để vừa hấp dẫn người mua thử nghiệm, vừa đảm bảo lợi nhuận khi mua số lượng lớn.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr9')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div id="p-step-4" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 4: Đăng Tải & Chuẩn Hóa Nội Dung Chuẩn B2B Quốc Tế</h3>
+            <span>Prompts 10 – 16</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 10</span>
+                <div class="p-name">Cấu Trúc Tiêu Đề Chuẩn SEO B2B</div>
+                <div class="p-desc">Kết hợp từ khóa chính, thuộc tính và ứng dụng theo công thức chuẩn.</div>
+                <div class="p-text" id="pr10">Hãy tạo 5 tiêu đề sản phẩm chuẩn SEO Alibaba cho mặt hàng [Tên sản phẩm]. Công thức: [Từ khóa mở rộng] + [Đặc tính/Chất liệu] + [Từ khóa chính] + [Ứng dụng/Chứng chỉ]. Độ dài tối ưu 80-120 ký tự, không lặp từ vô nghĩa.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr10')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 11</span>
+                <div class="p-name">Soạn Thảo Mô Tả Kỹ Thuật Chi Tiết</div>
+                <div class="p-desc">Xây dựng mô tả kỹ thuật, thông số, dịch vụ OEM/ODM và đóng gói.</div>
+                <div class="p-text" id="pr11">Hãy viết nội dung mô tả chi tiết sản phẩm cho [Tên sản phẩm] gồm các phần: 1. Thông số kỹ thuật (Bảng Specifications); 2. Ưu điểm nổi bật & Vật liệu; 3. Năng lực gia công tùy chỉnh (OEM/ODM/Custom Logo/Packaging); 4. Quy trình đóng gói & Vận chuyển (FOB/CIF).</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr11')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 12</span>
+                <div class="p-name">Kịch Bản Bối Cảnh AI Visual Studio</div>
+                <div class="p-desc">Gợi ý 5 bối cảnh hình ảnh thương mại chuẩn phong cách phương Tây.</div>
+                <div class="p-text" id="pr12">Tôi có ảnh chụp phông trắng của sản phẩm [Tên sản phẩm]. Hãy gợi ý 5 bối cảnh hình ảnh thương mại chuẩn phong cách phương Tây (ví dụ: phòng khách hiện đại, kho bãi công nghiệp, kệ siêu thị) để dùng tính năng AI Visual Studio đổi nền chuyên nghiệp.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr12')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 13</span>
+                <div class="p-name">Kịch Bản Video Kiểm Thử Công Năng</div>
+                <div class="p-desc">Tạo kịch bản video 15-30s nhấn mạnh độ bền, công năng và đóng gói.</div>
+                <div class="p-text" id="pr13">Hãy viết kịch bản chi tiết cho video sản phẩm 20 giây (gồm: góc quay, văn bản hiển thị trên màn hình, lời bình) tập trung làm nổi bật: Độ bền chịu lực, khả năng chống nước và quy trình đóng thùng carton xuất khẩu đạt chuẩn.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr13')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 14</span>
+                <div class="p-name">Nâng Điểm Chất Lượng Sản Phẩm (4.5+ Sao)</div>
+                <div class="p-desc">Kiểm tra các tiêu chí thiếu sót để đưa sản phẩm lên nhóm dẫn đầu.</div>
+                <div class="p-text" id="pr14">Sản phẩm [Link/Tên sản phẩm] của tôi hiện chỉ đạt điểm chất lượng 3.8 sao. Hãy kiểm tra các trường thông tin còn thiếu (thuộc tính, video, chứng chỉ, bảng giá) và hướng dẫn cụ thể từng bước để nâng điểm lên trên 4.5 sao.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr14')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 15</span>
+                <div class="p-name">Soạn Phần FAQ Giải Đáp Thắc Mắc Kỹ Thuật</div>
+                <div class="p-desc">Xây dựng bộ câu hỏi thường gặp để giải quyết trước do dự của Buyer.</div>
+                <div class="p-text" id="pr15">Hãy soạn 6 câu hỏi và câu trả lời thường gặp (FAQ) cho mặt hàng [Tên sản phẩm] xoay quanh: Thời gian làm mẫu (Sample Lead Time), Chi phí gửi mẫu, Điều khoản thanh toán (T/T, L/C, Trade Assurance) và Khả năng tùy chỉnh bao bì.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr15')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div id="p-step-5" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 5: Tối Ưu Lưu Lượng & Vận Hành Định Vị Địa Lý (GEO)</h3>
+            <span>Prompts 17 – 18</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 17</span>
+                <div class="p-name">Tối Ưu Hiển Thị Theo Thị Trường Mục Tiêu (GEO)</div>
+                <div class="p-desc">Điều chỉnh chứng chỉ, tiêu chuẩn đo lường khớp với Mỹ hoặc Châu Âu.</div>
+                <div class="p-text" id="pr17">Tôi muốn tập trung đẩy mạnh xuất khẩu sản phẩm [Tên sản phẩm] sang thị trường [Mỹ/Đức]. Hãy phân tích các tiêu chuẩn chứng nhận (như FDA, CE, FSC, RoHS), thuật ngữ đo lường (Inches/Cm) và thói quen tìm kiếm của người mua tại quốc gia này để tối ưu hóa bài đăng.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr17')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 18</span>
+                <div class="p-name">Kế Hoạch Tham Gia Triển Lãm Số (Online Trade Show)</div>
+                <div class="p-desc">Chuẩn bị sản phẩm Showcase và ưu đãi trước các sự kiện lớn.</div>
+                <div class="p-text" id="pr18">Chuẩn bị cho sự kiện Online Trade Show sắp tới của Alibaba.com, hãy hướng dẫn tôi danh sách các bước cần chuẩn bị: Lựa chọn sản phẩm Showcase, cập nhật giá ưu đãi sự kiện và tối ưu hình ảnh Minisite để đạt hiệu quả hiển thị cao nhất.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr18')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div id="p-step-6" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 6: Phân Tích Chân Dung Khách Hàng & Giao Tiếp Hỏi Hàng</h3>
+            <span>Prompts 19 – 22</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 19</span>
+                <div class="p-name">Phân Tích Hồ Sơ Người Mua (Buyer Profiling)</div>
+                <div class="p-desc">Đánh giá tiềm năng, quy mô và mức độ uy tín của Buyer từ thư hỏi hàng.</div>
+                <div class="p-text" id="pr19">Tôi vừa nhận được thư hỏi hàng từ khách hàng tên [Tên khách/Quốc gia] với nội dung: "[Nội dung thư]". Hãy phân tích mức độ tiềm năng của người mua này (Họ là nhà bán buôn, thương mại hay bán lẻ?) và những điểm cần lưu ý khi báo giá.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr19')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 20</span>
+                <div class="p-name">Kịch Bản Phản Hồi Thư Hỏi Hàng Tức Thì</div>
+                <div class="p-desc">Soạn phản hồi ngắn gọn, chuyên nghiệp và mở rộng đàm phán.</div>
+                <div class="p-text" id="pr20">Hãy viết thư phản hồi chuyên nghiệp gửi cho người mua quan tâm đến sản phẩm [Tên sản phẩm]. Cấu trúc: 1. Cảm ơn & xác nhận năng lực sản xuất; 2. Trả lời trực tiếp các câu hỏi của khách; 3. Đưa ra 2 câu hỏi gợi mở để làm rõ số lượng đặt hàng và cổng cảng đến; 4. Đính kèm E-catalog.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr20')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 21</span>
+                <div class="p-name">Kịch Bản Đàm Phán Xử Lý Phản Hồi Về Giá</div>
+                <div class="p-desc">Bảo vệ biên lợi nhuận bằng cách nhấn mạnh giá trị chất lượng và nguồn gốc.</div>
+                <div class="p-text" id="pr21">Khách hàng phản hồi: "Giá của bạn cao hơn 15% so với nhà cung cấp Trung Quốc". Hãy soạn thư trả lời khéo léo để bảo vệ mức giá: Nêu bật lợi thế nguồn gốc tại Việt Nam, chất lượng vật liệu bền hơn, chính sách bảo hành và đề xuất giải pháp giảm chi phí bằng cách tối ưu quy cách đóng gói hoặc tăng số lượng đặt hàng.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr21')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 22</span>
+                <div class="p-name">Kịch Bản Tự Động Bám Đuổi (Follow-up)</div>
+                <div class="p-desc">Chuỗi 3 tin nhắn nhắc nhở lịch sự cách nhau 4, 8 và 15 ngày.</div>
+                <div class="p-text" id="pr22">Khách hàng đã nhận bảng báo giá 4 ngày trước nhưng chưa trả lời. Hãy soạn chuỗi 3 tin nhắn follow-up cách nhau (Ngày 4, Ngày 8, Ngày 15) với giọng văn ân cần, chia sẻ thêm video sản xuất tại xưởng hoặc thông báo cập nhật giá cước vận chuyển mới nhất để khơi gợi lại cuộc trò chuyện.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr22')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div id="p-step-7" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 7: Khớp Lệnh Đấu Thầu RFQ & Chiến Lược Chốt Hợp Đồng</h3>
+            <span>Prompts 23 – 24</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 23</span>
+                <div class="p-name">Phân Tích & Soạn Thảo Thư Chào Giá RFQ</div>
+                <div class="p-desc">Soạn báo giá nổi bật, thể hiện năng lực và cam kết Trade Assurance.</div>
+                <div class="p-text" id="pr23">Tôi đang có đơn RFQ sau: "[Nội dung yêu cầu RFQ]". Hãy phân tích các tiêu chí kỹ thuật cốt lõi và soạn thảo thư báo giá (Quotation Letter) hấp dẫn nhất: Nêu rõ đơn giá FOB Hải Phòng/TP.HCM, thời gian sản xuất mẫu, hình ảnh sản phẩm tương tự đã làm và cam kết đảm bảo giao dịch qua Trade Assurance.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr23')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 24</span>
+                <div class="p-name">Kịch Bản Thúc Đẩy Đơn Hàng Mẫu (Trial Order)</div>
+                <div class="p-desc">Thuyết phục khách hàng đặt đơn mẫu thử trước khi ký hợp đồng lớn.</div>
+                <div class="p-text" id="pr24">Khách hàng còn ngần ngại về chất lượng trước khi đặt đơn hàng 1 container. Hãy viết thư thuyết phục khách đặt gói "Đơn hàng mẫu thử nghiệm (Trial Order)" với chi phí hỗ trợ, cam kết hoàn trả lại tiền mẫu khi ký hợp đồng chính thức, và hướng dẫn họ đặt lệnh thanh toán an toàn qua cổng Alibaba Trade Assurance.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr24')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 8 -->
+        <div id="p-step-8" class="step-panel">
+          <div class="step-banner">
+            <h3>Giai Đoạn 8: Đánh Giá Hiệu Suất & Tự Động Hóa Dài Hạn</h3>
+            <span>Prompts 25 – 27</span>
+          </div>
+          <div class="prompts-grid">
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 25</span>
+                <div class="p-name">Đo Lường Hiệu Quả Đầu Tư (ROI) & Tỷ Lệ Chuyển Đổi</div>
+                <div class="p-desc">Tính toán tỷ suất lợi nhuận và đánh giá chất lượng phản hồi gian hàng.</div>
+                <div class="p-text" id="pr25">Hãy tổng hợp báo cáo vận hành tháng qua: Tổng số Inquiry nhận được, Số khách hàng tiềm năng đã lưu vào CRM, Tỷ lệ phản hồi trong 1 giờ đầu tiên, và ước tính giá trị đơn hàng tiềm năng đang đàm phán để tính toán hiệu quả đầu tư (ROI).</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr25')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 26</span>
+                <div class="p-name">Cấu Hình Lịch Trình Tác Vụ Tự Động Định Kỳ</div>
+                <div class="p-desc">Cấu hình SAA tự động quét RFQ và gửi báo cáo định kỳ.</div>
+                <div class="p-text" id="pr26">Hãy thiết lập lịch biểu tự động cho tôi: 1. Mỗi sáng 8:30 quét và gửi danh sách 5 đơn RFQ mới nhất phù hợp; 2. Mỗi chiều 17:00 thông báo danh sách các khách hàng chưa phản hồi quá 24h; 3. Sáng thứ Hai hàng tuần tự động xuất báo cáo phân tích từ khóa hot.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr26')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+
+            <div class="p-box">
+              <div>
+                <span class="p-code">PROMPT 27</span>
+                <div class="p-name">Lộ Trình Thăng Hạng Gian Hàng (Star Rating)</div>
+                <div class="p-desc">Lộ trình 60 ngày nâng hạng sao gian hàng lên chuẩn 3 – 4 sao.</div>
+                <div class="p-text" id="pr27">Gian hàng của tôi hiện đang đạt hạng [Số sao] Sao. Hãy phân tích các tiêu chí đánh giá Star Rating của Alibaba.com (Năng lực sản phẩm, Năng lực tiếp thị, Hiệu suất phục vụ) và lập kế hoạch hành động chi tiết trong 60 ngày để đưa gian hàng lên hạng 3 Sao trở lên.</div>
+              </div>
+              <button class="p-copy-btn" onclick="copyPromptText('pr27')"><i class="fa-regular fa-copy"></i> Sao chép</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Rhythm Framework -->
+    <section class="section" id="framework">
+      <div class="section-header">
+        <div class="section-tag">Khung Quản Trị</div>
+        <h2>Nhịp Điệu Tác Nghiệp Tiêu Chuẩn (Daily - Weekly - Monthly)</h2>
+        <p>Phân bổ thời gian khoa học giúp đội ngũ tối ưu hóa hiệu suất vận hành với nguồn lực tinh gọn nhất</p>
+      </div>
+
+      <div class="rhythm-container">
+        <div class="rhythm-box">
+          <div class="rhythm-pill pill-daily">
+            <i class="fa-solid fa-sun"></i> Tác Nghiệp Hàng Ngày (15 – 30 Phút)
+          </div>
+          <h3>Duy Trì Tương Tác & Săn RFQ</h3>
+          <ul class="rhythm-items">
+            <li><i class="fa-solid fa-angle-right"></i> Kiểm tra tin nhắn hỏi hàng mới qua bộ lọc thông minh SAA.</li>
+            <li><i class="fa-solid fa-angle-right"></i> Báo giá nhanh 3 – 5 đơn RFQ chất lượng cao vừa được SAA khớp lệnh.</li>
+            <li><i class="fa-solid fa-angle-right"></i> Rà soát danh sách khách hàng cần follow-up nhắc nhở trong ngày.</li>
+          </ul>
+        </div>
+
+        <div class="rhythm-box">
+          <div class="rhythm-pill pill-weekly">
+            <i class="fa-solid fa-calendar-week"></i> Tác Nghiệp Hàng Tuần (1 – 2 Giờ)
+          </div>
+          <h3>Tối Ưu Bài Viết & Phân Tích Dữ Liệu</h3>
+          <ul class="rhythm-items">
+            <li><i class="fa-solid fa-angle-right"></i> Xuất báo cáo chẩn đoán sức khỏe gian hàng tuần (Prompt 01).</li>
+            <li><i class="fa-solid fa-angle-right"></i> Đăng mới hoặc tối ưu 3 – 5 sản phẩm bằng AI Visual Studio.</li>
+            <li><i class="fa-solid fa-angle-right"></i> Cập nhật danh sách từ khóa xu hướng mới từ phân tích thị trường.</li>
+          </ul>
+        </div>
+
+        <div class="rhythm-box">
+          <div class="rhythm-pill pill-monthly">
+            <i class="fa-solid fa-calendar-days"></i> Hoạch Định Hàng Tháng (Nửa Ngày)
+          </div>
+          <h3>Đánh Giá Chiến Lược & Tái Cơ Cấu</h3>
+          <ul class="rhythm-items">
+            <li><i class="fa-solid fa-angle-right"></i> Đánh giá tiến độ điểm sao (Star Rating) và cập nhật chứng chỉ mới.</li>
+            <li><i class="fa-solid fa-angle-right"></i> Tái cơ cấu ma trận sản phẩm và điều chỉnh biểu giá phân tầng.</li>
+            <li><i class="fa-solid fa-angle-right"></i> Lên kế hoạch tham gia Triển Lãm Trực Tuyến (Online Trade Show).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Enterprise Security -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-tag">An Ninh Doanh Nghiệp</div>
+        <h2>Kiến Trúc Tích Hợp & Chuẩn Bảo Mật Tập Đoàn</h2>
+        <p>Hạ tầng công nghệ vững chắc đảm bảo quyền riêng tư và an toàn dữ liệu kinh doanh tuyệt đối</p>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-card">
+          <div class="tech-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4>Bảo Mật Dữ Liệu Cấp Doanh Nghiệp</h4>
+          <p>Mọi dữ liệu kinh doanh, báo giá và thông tin khách hàng được mã hóa theo tiêu chuẩn an ninh nghiêm ngặt nhất của Alibaba Cloud, ngăn chặn tuyệt đối nguy cơ rò rỉ thông tin mật.</p>
+        </div>
+
+        <div class="tech-card">
+          <div class="tech-icon"><i class="fa-solid fa-arrows-split-up-and-left"></i></div>
+          <h4>Đồng Bộ Trực Tiếp Với My Alibaba</h4>
+          <p>Không qua các cổng trung gian phức tạp, SAA đọc và cập nhật dữ liệu trực tiếp vào hệ thống quản lý của gian hàng (MA) theo thời gian thực với độ trễ gần như bằng không.</p>
+        </div>
+
+        <div class="tech-card">
+          <div class="tech-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h4>Tương Thích Mở Rộng Accio Work</h4>
+          <p>Dễ dàng kết nối và điều khiển từ xa thông qua ứng dụng máy tính Accio Work, hỗ trợ quản lý tập trung nhiều gian hàng và kích hoạt các tác vụ lập lịch thông minh.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Alibaba.com <span>Smart Assistant Agent</span></h3>
+        <p>
+          Bạch thư giải pháp công nghệ trí tuệ nhân tạo toàn diện dành riêng cho các nhà cung cấp xuất khẩu B2B trên nền tảng Alibaba.com. Tối ưu hóa nguồn lực, nâng tầm giá trị thương hiệu và mở rộng giao thương quốc tế bền vững.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cấu Trúc Giải Pháp</h4>
+        <ul class="footer-links">
+          <li><a href="#overview">Tổng Quan Nền Tảng</a></li>
+          <li><a href="#conversion-funnel">Tối Ưu Phễu Chuyển Đổi</a></li>
+          <li><a href="#capabilities">4 Trụ Cột Năng Lực</a></li>
+          <li><a href="#sop-roadmap">Bản Đồ 27 Prompt SOP</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tài Nguyên Hỗ Trợ</h4>
+        <ul class="footer-links">
+          <li><a href="#matrix">Ma Trận Năng Lực So Sánh</a></li>
+          <li><a href="#framework">Khung Quản Trị Tác Nghiệp</a></li>
+          <li><a href="https://www.accio.com/work/doc" target="_blank">Tài Liệu Hướng Dẫn Kỹ Thuật</a></li>
+          <li><a href="https://supplier.alibaba.com" target="_blank">Cổng Nhà Bán Hàng Alibaba.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Alibaba.com Smart Assistant Agent (SAA) Solution Overview. All rights reserved.</div>
+      <div>Bạch Thư Năng Lực Trí Tuệ Nhân Tạo Thương Mại B2B</div>
+    </div>
+  </footer>
+
+  <!-- Script for Interactive Prompt Roadmap & Copy -->
+  <script>
+    function switchPromptStep(stepNum) {
+      const panels = document.querySelectorAll('.step-panel');
+      panels.forEach(p => p.classList.remove('active'));
+
+      const tabs = document.querySelectorAll('.p-tab');
+      tabs.forEach(t => t.classList.remove('active'));
+
+      const targetPanel = document.getElementById('p-step-' + stepNum);
+      if (targetPanel) {
+        targetPanel.classList.add('active');
+      }
+
+      if (tabs[stepNum - 1]) {
+        tabs[stepNum - 1].classList.add('active');
+      }
+    }
+
+    function copyPromptText(elementId) {
+      const text = document.getElementById(elementId).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert('Đã sao chép nội dung prompt vào bộ nhớ tạm!');
+      }).catch(err => {
+        console.error('Lỗi khi sao chép: ', err);
+      });
+    }
+  </script>
+</body>
+</html>
